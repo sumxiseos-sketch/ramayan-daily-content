@@ -529,6 +529,38 @@
         "sita"
       ],
       "releaseDate": "2026-12-02"
+    },
+    {
+      "id": "vr-k1-s001-v071",
+      "title": "The Golden Age of Rama's Reign",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "1",
+      "verse": "71-76",
+      "originalScript": "Devanagari",
+      "originalScriptText": "प्रहृष्टमुदितो लोकस्तुष्टः पुष्टः सुधार्मिकः ।\nनिरायमो अरोगश्च दुर्भिक्षभयवर्जितः ॥ ७१ ॥\n\nन पुत्रमरणं के चिद्द्रक्ष्यन्ति पुरुषाः क्व चित् ।\nनार्यश्चाविधवा नित्यं भविष्यन्ति पतिव्रताः ॥ ७२ ॥\n\nन वातजं भयं किं चिन्नाप्सु मज्जन्ति जन्तवः ।\nन चाग्रिजं भयं किं चिद्यथा कृतयुगे तथा ॥ ७३ ॥\n\nअश्वमेधशतैरिष्ट्वा तथा बहुसुवर्णकैः ।\nगवां कोट्ययुतं दत्त्वा विद्वद्भ्यो विधिपूर्वकम् ॥ ७४ ॥\n\nराजवंशाञ्शतगुणान्स्थापयिष्यति राघवः ।\nचातुर्वर्ण्यं च लोकेऽस्मिन्स्वे स्वे धर्मे नियोक्ष्यति ॥ ७५ ॥\n\nदशवर्षसहस्राणि दशवर्षशतानि च ।\nरामो राज्यमुपासित्वा ब्रह्मलोकं गमिष्यति ॥ ७६ ॥",
+      "transliteration": "prahṛṣṭamudito lokastuṣṭaḥ puṣṭaḥ sudhārmikaḥ |\nnirāyamo arogaśca durbhikṣabhayavarjitaḥ || 71 ||\n\nna putramaraṇaṃ ke ciddrakṣyanti puruṣāḥ kva cit |\nnāryaścāvidhavā nityaṃ bhaviṣyanti pativratāḥ || 72 ||\n\nna vātajaṃ bhayaṃ kiṃ cinnāpsu majjanti jantavaḥ |\nna cāgrijaṃ bhayaṃ kiṃ cidyathā kṛtayuge tathā || 73 ||\n\naśvamedhaśatairiṣṭvā tathā bahusuvarṇakaiḥ |\ngavāṃ koṭyayutaṃ dattvā vidvadbhyo vidhipūrvakam || 74 ||\n\nrājavaṃśāñśataguṇānsthāpayiṣyati rāghavaḥ |\ncāturvarṇyaṃ ca loke'sminsve sve dharme niyokṣyati || 75 ||\n\ndaśavarṣasahasrāṇi daśavarṣaśatāni ca |\nrāmo rājyamupāsitvā brahmalokaṃ gamiṣyati || 76 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Disease or famine ne'er oppressed\nHis happy people, richly blest\nWith all the joys of ample wealth,\nOf sweet content and perfect health.\nNo widow mourned her well-loved mate,\nNo sire his son's untimely fate.\nThey feared not storm or robber's hand;\nNo fire or flood laid waste the land:\nThe Golden Age had come again\nTo bless the days of Ráma's reign.\nFrom him, the great and glorious king,\nShall many a princely scion spring.\nAnd he shall rule, beloved by men,\nTen thousand years and hundreds ten,\nAnd when his life on earth is past\nTo Brahmá's world shall go at last.'"
+      },
+      "translationHi": {
+        "text": "बीमारी या अकाल ने कभी भी उसके सुखी लोगों पर अत्याचार नहीं किया, जो प्रचुर धन-धान्य, सुखद संतुष्टि और पूर्ण स्वास्थ्य के सभी सुखों से भरपूर आशीर्वाद पाए हुए थे। किसी विधवा ने अपने प्रिय पति के लिए शोक नहीं किया, किसी पिता ने अपने बेटे की असमय मृत्यु पर विलाप नहीं किया। वे न तो तूफ़ान से डरते थे और न ही लुटेरों के हाथों से; न तो आग ने और न ही बाढ़ ने देश को तबाह किया: राम के शासनकाल के दिनों को आशीर्वाद देने के लिए स्वर्ण युग फिर से आया था। उस महान और गौरवशाली राजा से, कई राजसी वंशज पैदा होंगे। और वह लोगों द्वारा प्रिय माना जाएगा, दस हज़ार वर्ष और सौ दस वर्ष तक शासन करेगा, और जब उसका पृथ्वी पर जीवन समाप्त हो जाएगा, तो अंततः ब्रह्मा की दुनिया में चला जाएगा।'"
+      },
+      "explanation": "Narada closes his account by describing Rama's reign: a happy people, free from illness, hunger and fear, and with no early deaths or grief. He compares it to the Krita Yuga, the age of truth. Rama is said to rule for eleven thousand years before going to the world of Brahma. Here good government is measured by how safe, healthy and content its people are.",
+      "lifeApplication": "Ask of any group you belong to, whether a family, a workplace or a street, whether the people in it feel safe, fed and at ease. Choose one small thing you can do to move it a little closer.",
+      "reflectionPrompt": "What would a good day look like for the people around you? What is one thing within your reach that could improve it?",
+      "themes": [
+        "dharma",
+        "leadership"
+      ],
+      "characters": [
+        "rama"
+      ],
+      "releaseDate": "2026-12-03"
     }
   ],
   "characters": [
