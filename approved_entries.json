@@ -561,6 +561,36 @@
         "rama"
       ],
       "releaseDate": "2026-12-03"
+    },
+    {
+      "id": "vr-k1-s001-v077",
+      "title": "Why This Telling Matters",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "1",
+      "verse": "77-79",
+      "originalScript": "Devanagari",
+      "originalScriptText": "इदं पवित्रं पापघ्नं पुण्यं वेदैश्च संमितम् ।\nयः पठेद्रामचरितं सर्वपापैः प्रमुच्यते ॥ ७७ ॥\n\nएतदाख्यानमायुष्यं पठन्रामायणं नरः ।\nसपुत्रपौत्रः सगणः प्रेत्य स्वर्गे महीयते ॥ ७८ ॥\n\nपठन्द्विजो वागृषभत्वमीयात्\nस्यात्क्षत्रियो भूमिपतित्वमीयात् ।\nवणिग्जनः पण्यफलत्वमीयाज्\nजनश्च शूद्रोऽपि महत्त्वमीयात् ॥ ७९ ॥",
+      "transliteration": "idaṃ pavitraṃ pāpaghnaṃ puṇyaṃ vedaiśca saṃmitam |\nyaḥ paṭhedrāmacaritaṃ sarvapāpaiḥ pramucyate || 77 ||\n\netadākhyānamāyuṣyaṃ paṭhanrāmāyaṇaṃ naraḥ |\nsaputrapautraḥ sagaṇaḥ pretya svarge mahīyate || 78 ||\n\npaṭhandvijo vāgṛṣabhatvamīyāt\nsyātkṣatriyo bhūmipatitvamīyāt |\nvaṇigjanaḥ paṇyaphalatvamīyāj\njanaśca śūdro'pi mahattvamīyāt || 79 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Whoe'er this noble poem reads\nThat tells the tale of Ráma's deeds,\nGood as the Scriptures, he shall be\nFrom every sin and blemish free.\nWhoever reads the saving strain,\nWith all his kin the heavens shall gain.\nBráhmans who read shall gather hence\nThe highest praise for eloquence.\nThe warrior, o'er the land shall reign,\nThe merchant, luck in trade obtain;\nAnd Śúdras listening ne'er shall fail\nTo reap advantage from the tale."
+      },
+      "translationHi": {
+        "text": "जो भी इस महान कविता को पढ़ेगा, जो राम के कारनामों की गाथा सुनाती है, वह शास्त्रों के समान नेक होगा और हर पाप और दोष से मुक्त होगा। जो भी इस उद्धारकारी काव्य को पढ़ेगा, वह अपने सभी परिजनों सहित स्वर्ग प्राप्त करेगा। जो ब्राह्मण इसे पढ़ेंगे, वे वाक्पटुता के लिए सर्वोच्च प्रशंसा प्राप्त करेंगे। योद्धा, देश पर राज करेगा, व्यापारी को व्यापार में सफलता मिलेगी; और सुनने वाले शूद्र भी इस कथा से लाभ उठाने में कभी असफल नहीं होंगे।"
+      },
+      "explanation": "The first chapter ends the way many ancient texts do, by naming the benefit of the work itself. The verses call the story of Rama purifying and say that reading it brings lasting good. The last verse says that learned people, rulers, traders and those who serve, each in their own place, gain something worthwhile from it. It invites everyone to take part in the story.",
+      "lifeApplication": "Pick a small, regular time for something that nourishes you, such as a few verses, a few quiet minutes or a short walk. A small habit kept daily does more than a big one begun and dropped.",
+      "reflectionPrompt": "What small daily practice would you like to keep up through the coming month? When in your day could it fit most easily?",
+      "themes": [
+        "devotion",
+        "wisdom"
+      ],
+      "characters": [],
+      "releaseDate": "2026-12-04"
     }
   ],
   "characters": [
