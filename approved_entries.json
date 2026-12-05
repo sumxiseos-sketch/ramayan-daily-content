@@ -650,6 +650,35 @@
         "valmiki"
       ],
       "releaseDate": "2026-12-06"
+    },
+    {
+      "id": "vr-k1-s002-v012",
+      "title": "Compassion Finds Its Voice",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "2",
+      "verse": "12-16",
+      "originalScript": "Devanagari",
+      "originalScriptText": "तथा तु तं द्विजं दृष्ट्वा निषादेन निपातितम् ।\nऋषेर्धर्मात्मनस्तस्य कारुण्यं समपद्यत ॥ १२ ॥\n\nततः करुणवेदित्वादधर्मोऽयमिति द्विजः ।\nनिशाम्य रुदतीं क्रौञ्चीमिदं वचनमब्रवीत् ॥ १३ ॥\n\nमा निषाद प्रतिष्ठां त्वमगमः शाश्वतीं समाः ।\nयत्क्रौञ्चमिथुनादेकमवधीः काममोहितम् ॥ १४ ॥\n\nतस्यैवं ब्रुवतश्चिन्ता बभूव हृदि वीक्षतः ।\nशोकार्तेनास्य शकुनेः किमिदं व्याहृतं मया ॥ १५ ॥\n\nचिन्तयन्स महाप्राज्ञश्चकार मतिमान्मतिम् ।\nशिष्यं चैवाब्रवीद्वाक्यमिदं स मुनिपुङ्गवः ॥ १६ ॥",
+      "transliteration": "tathā tu taṃ dvijaṃ dṛṣṭvā niṣādena nipātitam |\nṛṣerdharmātmanastasya kāruṇyaṃ samapadyata || 12 ||\n\ntataḥ karuṇaveditvādadharmo'yamiti dvijaḥ |\nniśāmya rudatīṃ krauñcīmidaṃ vacanamabravīt || 13 ||\n\nmā niṣāda pratiṣṭhāṃ tvamagamaḥ śāśvatīṃ samāḥ |\nyatkrauñcamithunādekamavadhīḥ kāmamohitam || 14 ||\n\ntasyaivaṃ bruvataścintā babhūva hṛdi vīkṣataḥ |\nśokārtenāsya śakuneḥ kimidaṃ vyāhṛtaṃ mayā || 15 ||\n\ncintayansa mahāprājñaścakāra matimānmatim |\nśiṣyaṃ caivābravīdvākyamidaṃ sa munipuṅgavaḥ || 16 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "The hermit saw the slaughtered bird,\nAnd all his heart with ruth was stirred.\nThe fowler's impious deed distressed\nHis gentle sympathetic breast,\nAnd while the curlew's sad cries rang\nWithin his ears, the hermit sang:\n'No fame be thine for endless time,\nBecause, base outcast, of thy crime,\nWhose cruel hand was fain to slay\nOne of this gentle pair at play!'\nE'en as he spoke his bosom wrought\nAnd laboured with the wondering thought\nWhat was the speech his ready tongue\nHad uttered when his heart was wrung.\nHe pondered long upon the speech,\nRecalled the words and measured each,"
+      },
+      "explanation": "Seeing the bird fall, Valmiki is moved to deep compassion and judges the act to be wrong. Hearing the female bird cry, he speaks words of rebuke to the hunter. Almost at once he stops to wonder about what has just come out of him, a grief-struck utterance. He becomes thoughtful and examines his own words before he speaks to his student. The passage shows a strong reaction followed by honest reflection.",
+      "lifeApplication": "When strong feeling makes you speak, give yourself a moment afterwards to look at your words. Ask what they showed about what matters to you, and whether you would say them the same way again.",
+      "reflectionPrompt": "Think of a time when your feelings spoke before you did. What did you learn from it?",
+      "themes": [
+        "compassion",
+        "wisdom"
+      ],
+      "characters": [
+        "valmiki"
+      ],
+      "releaseDate": "2026-12-07"
     }
   ],
   "characters": [
