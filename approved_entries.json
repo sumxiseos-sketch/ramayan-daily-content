@@ -679,6 +679,35 @@
         "valmiki"
       ],
       "releaseDate": "2026-12-07"
+    },
+    {
+      "id": "vr-k1-s002-v017",
+      "title": "Grief Becomes Verse",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "2",
+      "verse": "17-21",
+      "originalScript": "Devanagari",
+      "originalScriptText": "पादबद्धोऽक्षरसमस्तन्त्रीलयसमन्वितः ।\nशोकार्तस्य प्रवृत्तो मे श्लोको भवतु नान्यथा ॥ १७ ॥\n\nशिष्यस्तु तस्य ब्रुवतो मुनेर्वाक्यमनुत्तमम् ।\nप्रतिजग्राह संहृष्टस्तस्य तुष्टोऽभवद्गुरुः ॥ १८ ॥\n\nसोऽभिषेकं ततः कृत्वा तीर्थे तस्मिन्यथाविधि ।\nतमेव चिन्तयन्नर्थमुपावर्तत वै मुनिः ॥ १९ ॥\n\nभरद्वाजस्ततः शिष्यो विनीतः श्रुतवान्गुरोः ।\nकलशं पूर्णमादाय पृष्ठतोऽनुजगाम ह ॥ २० ॥\n\nस प्रविश्याश्रमपदं शिष्येण सह धर्मवित् ।\nउपविष्टः कथाश्चान्याश्चकार ध्यानमास्थितः ॥ २१ ॥",
+      "transliteration": "pādabaddho'kṣarasamastantrīlayasamanvitaḥ |\nśokārtasya pravṛtto me śloko bhavatu nānyathā || 17 ||\n\nśiṣyastu tasya bruvato munervākyamanuttamam |\npratijagrāha saṃhṛṣṭastasya tuṣṭo'bhavadguruḥ || 18 ||\n\nso'bhiṣekaṃ tataḥ kṛtvā tīrthe tasminyathāvidhi |\ntameva cintayannarthamupāvartata vai muniḥ || 19 ||\n\nbharadvājastataḥ śiṣyo vinītaḥ śrutavānguroḥ |\nkalaśaṃ pūrṇamādāya pṛṣṭhato'nujagāma ha || 20 ||\n\nsa praviśyāśramapadaṃ śiṣyeṇa saha dharmavit |\nupaviṣṭaḥ kathāścānyāścakāra dhyānamāsthitaḥ || 21 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "And thus exclaimed the saintly guide\nTo Bharadvája by his side:\n'With equal lines and even feet,\nWith rhythm and time and tone complete,\nThe measured form of words I spoke\nIn shock of grief be termed a śloke.'\nAnd Bharadvája, nothing slow\nHis faithful love and zeal to show,\nAnswered those words of wisdom, 'Be\nThe name, my lord, as pleases thee.'\nAs rules prescribe the hermit took\nSome lustral water from the brook.\nBut still on this his constant thought\nKept brooding, as his home he sought;\nWhile Bharadvája paced behind,\nA pupil sage of lowly mind,\nAnd in his hand a pitcher bore\nWith pure fresh water brimming o'er.\nSoon as they reached their calm retreat\nThe holy hermit took his seat;\nHis mind from worldly cares recalled,\nAnd mused in deepest thought enthralled."
+      },
+      "explanation": "Valmiki tells his student that the words he spoke, in four equal lines with a musical rhythm, came out of grief, and that this verse form should be called a shloka. Bharadvaja gladly accepts the idea, and his teacher is pleased. After bathing in the pool, Valmiki walks back still thinking about it, while Bharadvaja follows with a full pitcher. At the hermitage, Valmiki sits down and sinks into thought. Here a deep feeling is shaped into something that others can repeat and remember.",
+      "lifeApplication": "Strong feelings can become something useful. If you are carrying something heavy, try writing a few honest lines, drawing, singing or going for a walk, and give the feeling a form instead of keeping it in.",
+      "reflectionPrompt": "What feeling are you carrying right now? What form could you give it that would be gentle and useful?",
+      "themes": [
+        "compassion",
+        "wisdom"
+      ],
+      "characters": [
+        "valmiki"
+      ],
+      "releaseDate": "2026-12-08"
     }
   ],
   "characters": [
