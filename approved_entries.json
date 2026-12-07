@@ -708,6 +708,38 @@
         "valmiki"
       ],
       "releaseDate": "2026-12-08"
+    },
+    {
+      "id": "vr-k1-s002-v022",
+      "title": "A Guest Arrives",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "2",
+      "verse": "22-26",
+      "originalScript": "Devanagari",
+      "originalScriptText": "आजगाम ततो ब्रह्मा लोककर्ता स्वयम्प्रभुः ।\nचतुर्मुखो महातेजा द्रष्टुं तं मुनिपुङ्गवम् ॥ २२ ॥\n\nवाल्मीकिरथ तं दृष्ट्वा सहसोत्थाय वाग्यतः ।\nप्राञ्जलिः प्रयतो भूत्वा तस्थौ परमविस्मितः ॥ २३ ॥\n\nपूजयामास तं देवं पाद्यार्घ्यासनवन्दनैः ।\nप्रणम्य विधिवच्चैनं पृष्ट्वानामयमव्ययम् ॥ २४ ॥\n\nअथोपविश्य भगवानासने परमार्चिते ।\nवाल्मीकये महर्षये सन्दिदेशासनं ततः ॥ २५ ॥\n\nउपविष्टे तदा तस्मिन्साक्षाल्लोकपितामहे ।\nतद्गतेनैव मनसा वाल्मीकिर्ध्यानमास्थितः ॥ २६ ॥",
+      "transliteration": "ājagāma tato brahmā lokakartā svayamprabhuḥ |\ncaturmukho mahātejā draṣṭuṃ taṃ munipuṅgavam || 22 ||\n\nvālmīkiratha taṃ dṛṣṭvā sahasotthāya vāgyataḥ |\nprāñjaliḥ prayato bhūtvā tasthau paramavismitaḥ || 23 ||\n\npūjayāmāsa taṃ devaṃ pādyārghyāsanavandanaiḥ |\npraṇamya vidhivaccainaṃ pṛṣṭvānāmayamavyayam || 24 ||\n\nathopaviśya bhagavānāsane paramārcite |\nvālmīkaye maharṣaye sandideśāsanaṃ tataḥ || 25 ||\n\nupaviṣṭe tadā tasminsākṣāllokapitāmahe |\ntadgatenaiva manasā vālmīkirdhyānamāsthitaḥ || 26 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Then glorious Brahmá, Lord Most High,\nCreator of the earth and sky,\nThe four-faced God, to meet the sage\nCame to Válmíki's hermitage.\nSoon as the mighty God he saw,\nUp sprang the saint in wondering awe.\nMute, with clasped hands, his head he bent,\nAnd stood before him reverent.\nHis honoured guest he greeted well,\nWho bade him of his welfare tell;\nGave water for his blessed feet,\nBrought offerings, and prepared a seat,\nIn honoured place the God Most High\nSate down, and bade the saint sit nigh.\nThere sate before Válmíki's eyes\nThe Father of the earth and skies;"
+      },
+      "translationHi": {
+        "text": "तब महिमामय ब्रह्मा, परम प्रभु, पृथ्वी और आकाश के सृष्टिकर्ता, चार मुख वाले देव, ऋषि से मिलने के लिए वाल्मीकि के आश्रम में आए। जैसे ही उसने उस शक्तिशाली देवता को देखा, वह संत आश्चर्य और विस्मय से भर कर उठ खड़ा हुआ। वह चुपचाप, हाथ जोड़कर, सिर झुकाकर, श्रद्धा से उसके सामने खड़ा हो गया। उसने अपने सम्मानित अतिथि का अच्छा स्वागत किया, जिन्होंने उससे अपने कुशल-क्षेम की जानकारी माँगी; उसने उनके पवित्र चरणों को जल दिया, भेंटें लाईं और एक आसन तैयार किया। सर्वोच्च परमेश्वर उस प्रतिष्ठित स्थान पर विराजमान हुए और उन्होंने संत को अपने निकट बैठने का आदेश दिया। वहाँ वाल्मीकि की आँखों के सामने धरती और आकाश के पिता विराजमान थे;"
+      },
+      "explanation": "Brahma, the four-faced creator, comes to the hermitage to see Valmiki. Valmiki rises at once, speechless and astonished, and stands with folded hands. He welcomes him with water for his feet, offerings and a seat, bows, and asks after his well-being. Brahma sits on the honoured seat and invites Valmiki to sit as well. Even then, Valmiki's mind is elsewhere, still absorbed in what he saw by the river.",
+      "lifeApplication": "Welcoming someone well uses small things: standing up, offering a seat, asking how they are. Greet the next person who comes to you with your full attention, with your phone put down.",
+      "reflectionPrompt": "Whose arrival do you tend to take for granted? What small gesture of welcome could you offer them this week?",
+      "themes": [
+        "dharma"
+      ],
+      "characters": [
+        "valmiki",
+        "brahma"
+      ],
+      "releaseDate": "2026-12-09"
     }
   ],
   "characters": [
@@ -881,6 +913,16 @@
       "importance": "Rama meets the vanara Hanuman at the Pampa lake, and Hanuman's words lead Rama to Sugriva.",
       "introducedIn": "vr-k1-s001-v047",
       "firstMention": "1.1.47",
+      "relations": []
+    },
+    {
+      "id": "brahma",
+      "name": "Brahma",
+      "nameDevanagari": "ब्रह्मा",
+      "role": "The four-faced creator who visits Valmiki",
+      "importance": "Brahma comes to Valmiki's hermitage. Valmiki rises in astonishment and honours him with water, offerings and a seat.",
+      "introducedIn": "vr-k1-s002-v022",
+      "firstMention": "1.2.22",
       "relations": []
     }
   ]
