@@ -740,6 +740,36 @@
         "brahma"
       ],
       "releaseDate": "2026-12-09"
+    },
+    {
+      "id": "vr-k1-s002-v027",
+      "title": "A Blessing to Begin",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "2",
+      "verse": "27-31",
+      "originalScript": "Devanagari",
+      "originalScriptText": "पापात्मना कृतं कष्टं वैरग्रहणबुद्धिना ।\nयस्तादृशं चारुरवं क्रौञ्चं हन्यादकारणात् ॥ २७ ॥\n\nशोचन्नेव मुहुः क्रौञ्चीमुपश्लोकमिमं पुनः ।\nजगावन्तर्गतमना भूत्वा शोकपरायणः ॥ २८ ॥\n\nतमुवाच ततो ब्रह्मा प्रहसन्मुनिपुङ्गवम् ।\nश्लोक एव त्वया बद्धो नात्र कार्या विचारणा ॥ २९ ॥\n\nमच्छन्दादेव ते ब्रह्मन्प्रवृत्तेयं सरस्वती ।\nरामस्य चरितं कृत्स्नं कुरु त्वमृषिसत्तम ॥ ३० ॥\n\nधर्मात्मनो गुणवतो लोके रामस्य धीमतः ।\nवृत्तं कथय धीरस्य यथा ते नारदाच्छ्रुतम् ॥ ३१ ॥",
+      "transliteration": "pāpātmanā kṛtaṃ kaṣṭaṃ vairagrahaṇabuddhinā |\nyastādṛśaṃ cāruravaṃ krauñcaṃ hanyādakāraṇāt || 27 ||\n\nśocanneva muhuḥ krauñcīmupaślokamimaṃ punaḥ |\njagāvantargatamanā bhūtvā śokaparāyaṇaḥ || 28 ||\n\ntamuvāca tato brahmā prahasanmunipuṅgavam |\nśloka eva tvayā baddho nātra kāryā vicāraṇā || 29 ||\n\nmacchandādeva te brahmanpravṛtteyaṃ sarasvatī |\nrāmasya caritaṃ kṛtsnaṃ kuru tvamṛṣisattama || 30 ||\n\ndharmātmano guṇavato loke rāmasya dhīmataḥ |\nvṛttaṃ kathaya dhīrasya yathā te nāradācchrutam || 31 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "But still the hermit's thoughts were bent\nOn one thing only, all intent\nOn that poor curlew's mournful fate\nLamenting for her slaughtered mate;\nAnd still his lips, in absent mood,\nThe verse that told his grief, renewed:\n'Woe to the fowler's impious hand\nThat did the deed that folly planned;\nThat could to needless death devote\nThe curlew of the tuneful throat!'\nThe heavenly Father smiled in glee,\nAnd said, 'O best of hermits, see,\nA verse, unconscious thou hast made;\nNo longer be the task delayed.\nSeek not to trace, with labour vain,\nThe unpremeditated strain.\nThe tuneful lines thy lips rehearsed\nSpontaneous from thy bosom burst,\nThen come, O best of seers, relate\nThe life of Ráma good and great,\nThe tale that saintly Nárad told,\nIn all its glorious length unfold.\nOf all the deeds his arm has done\nUpon this earth, omit not one,\nAnd thus the noble life record\nOf that wise, brave, and virtuous lord."
+      },
+      "explanation": "Valmiki, still grieving for the bird, repeats his verse once more. Brahma smiles and tells him that he has indeed composed a shloka and need not doubt it. The words came from Brahma's own will, he says, and now Valmiki should compose the whole story of Rama, the wise and virtuous prince, as he heard it from Narada. A verse that began as grief is now offered a larger purpose.",
+      "lifeApplication": "Not every gift arrives with a plan. If you stumble into something you do well, like explaining things or making people laugh, take it seriously and ask what it could be used for.",
+      "reflectionPrompt": "What do you do easily that others seem to find difficult? How could you give it a purpose beyond yourself?",
+      "themes": [
+        "wisdom",
+        "devotion"
+      ],
+      "characters": [
+        "valmiki",
+        "brahma"
+      ],
+      "releaseDate": "2026-12-10"
     }
   ],
   "characters": [
