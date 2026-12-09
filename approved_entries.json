@@ -770,6 +770,36 @@
         "brahma"
       ],
       "releaseDate": "2026-12-10"
+    },
+    {
+      "id": "vr-k1-s002-v032",
+      "title": "A Promise That the Story Will Last",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "2",
+      "verse": "32-36",
+      "originalScript": "Devanagari",
+      "originalScriptText": "रहस्यं च प्रकाशं च यद्वृत्तं तस्य धीमतः ।\nरामस्य सह सौमित्रे राक्षसानां च सर्वशः ॥ ३२ ॥\n\nवैदेह्याश्चैव यद्वृत्तं प्रकाशं यदि वा रहः ।\nतच्चाप्यविदितं सर्वं विदितं ते भविष्यति ॥ ३३ ॥\n\nन ते वागनृता काव्ये का चिदत्र भविष्यति ।\nकुरु राम कथां पुण्यां श्लोकबद्धां मनोरमाम् ॥ ३४ ॥\n\nयावत्स्थास्यन्ति गिरयः सरितश्च महीतले ।\nतावद्रामायणकथा लोकेषु प्रचरिष्यति ॥ ३५ ॥\n\nयावद्रामस्य च कथा त्वत्कृता प्रचरिष्यति ।\nतावदूर्ध्वमधश्च त्वं मल्लोकेषु निवत्स्यसि ॥ ३६ ॥",
+      "transliteration": "rahasyaṃ ca prakāśaṃ ca yadvṛttaṃ tasya dhīmataḥ |\nrāmasya saha saumitre rākṣasānāṃ ca sarvaśaḥ || 32 ||\n\nvaidehyāścaiva yadvṛttaṃ prakāśaṃ yadi vā rahaḥ |\ntaccāpyaviditaṃ sarvaṃ viditaṃ te bhaviṣyati || 33 ||\n\nna te vāganṛtā kāvye kā cidatra bhaviṣyati |\nkuru rāma kathāṃ puṇyāṃ ślokabaddhāṃ manoramām || 34 ||\n\nyāvatsthāsyanti girayaḥ saritaśca mahītale |\ntāvadrāmāyaṇakathā lokeṣu pracariṣyati || 35 ||\n\nyāvadrāmasya ca kathā tvatkṛtā pracariṣyati |\ntāvadūrdhvamadhaśca tvaṃ mallokeṣu nivatsyasi || 36 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "His every act today displayed,\nHis secret life to none betrayed:\nHow Lakshman, how the giants fought;\nWith high emprise and hidden thought:\nAnd all that Janak's child befell\nWhere all could see, where none could tell,\nThe whole of this shall truly be\nMade known, O best of saints, to thee.\nIn all thy poem, through my grace,\nNo word of falsehood shall have place.\nBegin the story, and rehearse\nThe tale divine in charming verse.\nAs long as in this firm-set land\nThe streams shall flow, the mountains stand,\nSo long throughout the world, be sure,\nThe great Rámáyan shall endure.\nWhile the Rámáyan's ancient strain\nShall glorious in the earth remain,\nTo higher spheres shalt thou arise\nAnd dwell with me above the skies!"
+      },
+      "explanation": "Brahma promises Valmiki that everything about Rama, Lakshmana, the demons and Sita, whether known to the world or hidden, will become known to him. He adds that no word of Valmiki's poem will be untrue. He tells Valmiki to compose the story in pleasing verse, and promises that it will live as long as mountains stand and rivers flow. As long as the story is told, Valmiki will live in Brahma's realms. The poem begins with a promise of truth and a promise that it will last.",
+      "lifeApplication": "Work that is honest tends to last longer than work that is clever. Whatever you make or do this week, such as a message, a task or a meal, ask whether it is true and carefully done, and then give it your best effort.",
+      "reflectionPrompt": "What do you want to have made or left behind that would still be useful long after today? What is one honest step toward it?",
+      "themes": [
+        "truth",
+        "wisdom"
+      ],
+      "characters": [
+        "valmiki",
+        "brahma"
+      ],
+      "releaseDate": "2026-12-11"
     }
   ],
   "characters": [
