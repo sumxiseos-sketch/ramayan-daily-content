@@ -800,6 +800,36 @@
         "brahma"
       ],
       "releaseDate": "2026-12-11"
+    },
+    {
+      "id": "vr-k1-s002-v037",
+      "title": "The First Poem Begins",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "2",
+      "verse": "37-41",
+      "originalScript": "Devanagari",
+      "originalScriptText": "इत्युक्त्वा भगवान्ब्रह्मा तत्रैवान्तरधीयत ।\nततः सशिष्यो वाल्मीकिर्मुनिर्विस्मयमाययौ ॥ ३७ ॥\n\nतस्य शिष्यास्ततः सर्वे जगुः श्लोकमिमं पुनः ।\nमुहुर्मुहुः प्रीयमाणाः प्राहुश्च भृशविस्मिताः ॥ ३८ ॥\n\nसमाक्षरैश्चतुर्भिर्यः पादैर्गीतो महर्षिणा ।\nसोऽनुव्याहरणाद्भूयः शोकः श्लोकत्वमागतः ॥ ३९ ॥\n\nतस्य बुद्धिरियं जाता वाल्मीकेर्भावितात्मनः ।\nकृत्स्नं रामायणं काव्यमीदृशैः करवाण्यहम् ॥ ४० ॥\n\nउदारवृत्तार्थपदैर्मनोरमैस्\nतदास्य रामस्य चकार कीर्तिमान् ।\nसमाक्षरैः श्लोकशतैर्यशस्विनो\nयशस्करं काव्यमुदारधीर्मुनिः ॥ ४१ ॥",
+      "transliteration": "ityuktvā bhagavānbrahmā tatraivāntaradhīyata |\ntataḥ saśiṣyo vālmīkirmunirvismayamāyayau || 37 ||\n\ntasya śiṣyāstataḥ sarve jaguḥ ślokamimaṃ punaḥ |\nmuhurmuhuḥ prīyamāṇāḥ prāhuśca bhṛśavismitāḥ || 38 ||\n\nsamākṣaraiścaturbhiryaḥ pādairgīto maharṣiṇā |\nso'nuvyāharaṇādbhūyaḥ śokaḥ ślokatvamāgataḥ || 39 ||\n\ntasya buddhiriyaṃ jātā vālmīkerbhāvitātmanaḥ |\nkṛtsnaṃ rāmāyaṇaṃ kāvyamīdṛśaiḥ karavāṇyaham || 40 ||\n\nudāravṛttārthapadairmanoramais\ntadāsya rāmasya cakāra kīrtimān |\nsamākṣaraiḥ ślokaśatairyaśasvino\nyaśaskaraṃ kāvyamudāradhīrmuniḥ || 41 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "He spoke, and vanished into air,\nAnd left Válmíki wondering there.\nThe pupils of the holy man,\nMoved by their love of him, began\nTo chant that verse, and ever more\nThey marvelled as they sang it o'er:\n'Behold, the four-lined balanced rime,\nRepeated over many a time,\nIn words that from the hermit broke\nIn shock of grief, becomes a śloke.'\nThis measure now Válmíki chose\nWherein his story to compose.\nIn hundreds of such verses, sweet\nWith equal lines and even feet,\nThe saintly poet, lofty-souled,\nThe glorious deeds of Ráma told."
+      },
+      "explanation": "Brahma disappears, and Valmiki and his students are left amazed. The students sing the verse again and again, delighted, and remark that the grief, shoka, has become shloka, a verse. Valmiki then decides to compose the entire Ramayana in verses of this kind. With generous, well-chosen words he sets about the poem, hundreds of balanced verses that tell Rama's glory. The great epic grows from a single verse.",
+      "lifeApplication": "A big project can begin with one small piece that is repeated, shared and built upon. Choose something you want to grow, such as a habit or a skill, and take one small step today.",
+      "reflectionPrompt": "What is the smallest first piece of something you want to build? Who could help you repeat it until it becomes steady?",
+      "themes": [
+        "devotion",
+        "wisdom"
+      ],
+      "characters": [
+        "valmiki",
+        "brahma"
+      ],
+      "releaseDate": "2026-12-12"
     }
   ],
   "characters": [
