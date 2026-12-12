@@ -862,6 +862,39 @@
         "valmiki"
       ],
       "releaseDate": "2026-12-13"
+    },
+    {
+      "id": "vr-k1-s003-v006",
+      "title": "The Story Turns to Exile",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "3",
+      "verse": "6-10",
+      "originalScript": "Devanagari",
+      "originalScriptText": "व्याघातं चाभिषेकस्य रामस्य च विवासनम् ।\nराज्ञः शोकं विलापं च परलोकस्य चाश्रयम् ॥ ६ ॥\nप्रकृतीनां विषादं च प्रकृतीनां विसर्जनम् ।\nनिषादाधिपसंवादं सूतोपावर्तनं तथा ॥ ७ ॥\nगङ्गायाश्चाभिसन्तारं भरद्वाजस्य दर्शनम् ।\nभरद्वाजाभ्यनुज्ञानाच्चित्रकूटस्य दर्शनम् ॥ ८ ॥\nवास्तुकर्मनिवेशं च भरतागमनं तथा ।\nप्रसादनं च रामस्य पितुश्च सलिलक्रियाम् ॥ ९ ॥\nपादुकाग्र्याभिषेकं च नन्दिग्राम निवासनम् ।\nदण्डकारण्यगमनं सुतीक्ष्णेन समागमम् ॥ १० ॥",
+      "transliteration": "vyāghātaṃ cābhiṣekasya rāmasya ca vivāsanam |\nrājñaḥ śokaṃ vilāpaṃ ca paralokasya cāśrayam || 6 ||\nprakṛtīnāṃ viṣādaṃ ca prakṛtīnāṃ visarjanam |\nniṣādādhipasaṃvādaṃ sūtopāvartanaṃ tathā || 7 ||\ngaṅgāyāścābhisantāraṃ bharadvājasya darśanam |\nbharadvājābhyanujñānāccitrakūṭasya darśanam || 8 ||\nvāstukarmaniveśaṃ ca bharatāgamanaṃ tathā |\nprasādanaṃ ca rāmasya pituśca salilakriyām || 9 ||\npādukāgryābhiṣekaṃ ca nandigrāma nivāsanam |\ndaṇḍakāraṇyagamanaṃ sutīkṣṇena samāgamam || 10 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "How the king grieved and groaned, and cried,\nAnd swooned away and pining died.\nThe subjects' woe when thus bereft;\nAnd how the following crowds he left:\nWith Guha talked, and firmly stern\nOrdered his driver to return.\nHow Gangá's farther shore he gained;\nBy Bharadvája entertained,\nBy whose advice he journeyed still\nAnd came to Chitrakúta's hill.\nHow there he dwelt and built a cot;\nHow Bharat journeyed to the spot;\nHis earnest supplication made;\nDrink-offerings to their father paid;\nThe sandals given by Ráma's hand,\nAs emblems of his right to stand:\nHow from his presence Bharat went\nAnd years in Nandigráma spent.\nHow Ráma entered Dandak wood\nAnd in Sutíkshna's presence stood."
+      },
+      "translationHi": {
+        "text": "राजा कैसे विलाप करता, कराहता और रोता था, और कैसे बेहोश होकर तड़प-तड़पकर मर गया। इस तरह से वंचित होने पर प्रजा का दुःख; और उसने पीछे आने वाली भीड़ को कैसे छोड़ा: गुह से बात की और अपने सारथी को सख्ती से लौटने का आदेश दिया। वह कैसे गंगा के पार के किनारे तक पहुँचा; भरद्वाज ने उसका स्वागत किया, जिनकी सलाह पर वह आगे बढ़ता रहा और चित्रकूट की पहाड़ी पर पहुँचा। वहाँ वह कैसे रहा और एक झोपड़ी बनाई; भरत कैसे उस स्थान तक पहुँचा; उसने कैसे विनम्र निवेदन किया; अपने पिता को पेय-भोग अर्पित किए; राम के हाथों से दिए गए चप्पल, उनके खड़े होने के अधिकार के प्रतीक के रूप में: भरत कैसे उनकी उपस्थिति से दूर चले गए और नंदिग्राम में वर्षों बिताए। रामा कैसे दंडक वन में प्रवेश किया और सूतिक्षणा के सामने खड़े हुए।"
+      },
+      "explanation": "The list continues with the hard chapters. Rama's coronation is broken off, he goes into exile, the king grieves and dies, and the people mourn. Rama crosses the Ganga, reaches Chitrakuta and builds a hut there. Bharata comes, offers water for their father, takes the sandals and spends years at Nandigrama. Rama then enters the Dandaka forest and meets Sutikshna. The poet includes the painful parts as well as the joyful ones.",
+      "lifeApplication": "A true account of a life includes its setbacks. When you look back on a hard period, try telling it in order and without leaving out the difficult parts, so you can see how you came through.",
+      "reflectionPrompt": "Which hard chapter of your own story can you look at calmly now? What helped you through it?",
+      "themes": [
+        "family",
+        "dharma"
+      ],
+      "characters": [
+        "rama",
+        "bharata"
+      ],
+      "releaseDate": "2026-12-14"
     }
   ],
   "characters": [
