@@ -895,6 +895,41 @@
         "bharata"
       ],
       "releaseDate": "2026-12-14"
+    },
+    {
+      "id": "vr-k1-s003-v011",
+      "title": "From Loss to Friendship",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "3",
+      "verse": "11-15",
+      "originalScript": "Devanagari",
+      "originalScriptText": "अनसूयासमस्यां च अङ्गरागस्य चार्पणम् ।\nशूर्पणख्याश्च संवादं विरूपकरणं तथा ॥ ११ ॥\nवधं खरत्रिशिरसोरुत्थानं रावणस्य च ।\nमारीचस्य वधं चैव वैदेह्या हरणं तथा ॥ १२ ॥\nराघवस्य विलापं च गृध्रराजनिबर्हणम् ।\nकबन्धदर्शनं चैव पम्पायाश्चापि दर्शनम् ॥ १३ ॥\nशर्बर्या दर्शनं चैव हनूमद्दर्शनं तथा ।\nविलापं चैव पम्पायां राघवस्य महात्मनः ॥ १४ ॥\nऋष्यमूकस्य गमनं सुग्रीवेण समागमम् ।\nप्रत्ययोत्पादनं सख्यं वालिसुग्रीवविग्रहम् ॥ १५ ॥",
+      "transliteration": "anasūyāsamasyāṃ ca aṅgarāgasya cārpaṇam |\nśūrpaṇakhyāśca saṃvādaṃ virūpakaraṇaṃ tathā || 11 ||\nvadhaṃ kharatriśirasorutthānaṃ rāvaṇasya ca |\nmārīcasya vadhaṃ caiva vaidehyā haraṇaṃ tathā || 12 ||\nrāghavasya vilāpaṃ ca gṛdhrarājanibarhaṇam |\nkabandhadarśanaṃ caiva pampāyāścāpi darśanam || 13 ||\nśarbaryā darśanaṃ caiva hanūmaddarśanaṃ tathā |\nvilāpaṃ caiva pampāyāṃ rāghavasya mahātmanaḥ || 14 ||\nṛṣyamūkasya gamanaṃ sugrīveṇa samāgamam |\npratyayotpādanaṃ sakhyaṃ vālisugrīvavigraham || 15 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "The favour Anasúyá showed,\nThe wondrous balsam she bestowed.\nHow Śúrpanakhá underwent\nThe mockery and disfigurement.\nOf Triśirá's and Khara's fall,\nOf Rávan roused at vengeance call,\nMáricha doomed, without escape;\nThe fair Videhan lady's rape.\nHow Ráma wept and raved in vain,\nAnd how the Vulture-king was slain.\nHow Ráma fierce Kabandha slew;\nThen to the side of Pampá drew.\nMet Hanumán, and her whose vows\nWere kept beneath the greenwood boughs.\nHow Raghu's son the lofty-souled,\nOn Pampá's bank wept uncontrolled,\nThen journeyed, Rishyamúk to reach,\nAnd of Sugríva then had speech.\nThe friendship made, which both had sought:\nHow Báli and Sugríva fought."
+      },
+      "translationHi": {
+        "text": "अनुसूया ने जो कृपा दिखाई, वह अद्भुत मरहम जो उसने दिया। शूर्पणखा ने किस तरह उपहास और विकृति का सामना किया। त्रिशिरा और खर के पतन का, रावण के प्रतिशोध की पुकार पर भड़क उठने का, मारीच के बचने का कोई रास्ता न होने का; सुंदर विदेह राजकुमारी के अपहरण का। रामा कैसे व्यर्थ रोया और पागल हुआ, और गिद्ध-राज कैसे मारा गया। रामा ने कैसे भयंकर कबंध का वध किया; फिर पम्पा के किनारे पर पहुँचा। हनुमान से मुलाकात हुई और उस स्त्री से भी, जिसकी तपस्या हरे-भरे पेड़ों की डालियों के नीचे पूरी हुई थी। कैसे रघु के उच्च-आत्मा वाले पुत्र, पम्पा के तट पर बेकाबू होकर रोए, फिर रिष्यमूक तक पहुँचने के लिए यात्रा की, और फिर सुग्रीव से बातचीत की। दोनों की दोस्ती हुई, जिसकी दोनों को तलाश थी: बाली और सुग्रीव कैसे लड़े।"
+      },
+      "explanation": "The summary moves quickly through the forest years: the visit to Anasuya, the encounter with Shurpanakha, the fall of Khara and Trishira, Ravana's anger, Maricha and the abduction of Sita. Rama weeps, Jatayu dies, and Rama meets Kabandha, Shabari and Hanuman at Pampa, and then Sugriva. The friendship with Sugriva and his quarrel with Vali come next. Loss is followed by new alliances.",
+      "lifeApplication": "In hard times, help often comes from unexpected people. If you are going through a loss, stay open to those who offer friendship, and be ready to offer help in return.",
+      "reflectionPrompt": "Who came into your life when you needed them? Who might need you now?",
+      "themes": [
+        "friendship",
+        "compassion"
+      ],
+      "characters": [
+        "rama",
+        "sita",
+        "ravana",
+        "hanuman"
+      ],
+      "releaseDate": "2026-12-15"
     }
   ],
   "characters": [
@@ -1078,6 +1113,16 @@
       "importance": "Brahma comes to Valmiki's hermitage. Valmiki rises in astonishment and honours him with water, offerings and a seat.",
       "introducedIn": "vr-k1-s002-v022",
       "firstMention": "1.2.22",
+      "relations": []
+    },
+    {
+      "id": "anasuya",
+      "name": "Anasuya",
+      "nameDevanagari": "अनसूया",
+      "role": "Woman named in Valmiki's outline",
+      "importance": "The outline names a visit to her and the gift of a fragrant unguent as one episode of the story. The poem tells it in full later.",
+      "introducedIn": "vr-k1-s003-v011",
+      "firstMention": "1.3.11",
       "relations": []
     }
   ]
