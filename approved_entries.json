@@ -930,6 +930,40 @@
         "hanuman"
       ],
       "releaseDate": "2026-12-15"
+    },
+    {
+      "id": "vr-k1-s003-v016",
+      "title": "The Search Begins",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "3",
+      "verse": "16-20",
+      "originalScript": "Devanagari",
+      "originalScriptText": "वालिप्रमथनं चैव सुग्रीवप्रतिपादनम् ।\nताराविलापसमयं वर्षरात्रिनिवासनम् ॥ १६ ॥\nकोपं राघवसिंहस्य बलानामुपसङ्ग्रहम् ।\nदिशः प्रस्थापनं चैव पृथिव्याश् च निवेदनम् ॥ १७ ॥\nअङ्गुलीयकदानं च ऋक्षस्य बिलदर्शनम् ।\nप्रायोपवेशनं चैव सम्पातेश्चापि दर्शनम् ॥ १८ ॥\nपर्वतारोहणं चैव सागरस्य च लङ्घनम् ।\nरात्रौ लङ्काप्रवेशं च एकस्यापि विचिन्तनम् ॥ १९ ॥\nआपानभूमिगमनमवरोधस्य दर्शनम् ।\nअशोकवनिकायानं सीतायाश्चापि दर्शनम् ॥ २० ॥",
+      "transliteration": "vālipramathanaṃ caiva sugrīvapratipādanam |\ntārāvilāpasamayaṃ varṣarātrinivāsanam || 16 ||\nkopaṃ rāghavasiṃhasya balānāmupasaṅgraham |\ndiśaḥ prasthāpanaṃ caiva pṛthivyāś ca nivedanam || 17 ||\naṅgulīyakadānaṃ ca ṛkṣasya biladarśanam |\nprāyopaveśanaṃ caiva sampāteścāpi darśanam || 18 ||\nparvatārohaṇaṃ caiva sāgarasya ca laṅghanam |\nrātrau laṅkāpraveśaṃ ca ekasyāpi vicintanam || 19 ||\nāpānabhūmigamanamavarodhasya darśanam |\naśokavanikāyānaṃ sītāyāścāpi darśanam || 20 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "How Báli in the strife was slain,\nAnd how Sugríva came to reign.\nThe treaty, Tára's wild lament;\nThe rainy nights in watching spent.\nThe wrath of Raghu's lion son;\nThe gathering of the hosts in one.\nThe sending of the spies about,\nAnd all the regions pointed out.\nThe ring by Ráma's hand bestowed;\nThe cave wherein the bear abode.\nThe fast proposed, their lives to end;\nSampati gained to be their friend.\nThe scaling of the hill, the leap\nOf Hanumán across the deep.\nHow Hanuman stole in at eve;\nHis plan the giants to deceive.\nHow through the square he made his way\nTo chambers where the women lay,\nWithin the Aśoka garden came\nAnd there found Ráma's captive dame,"
+      },
+      "translationHi": {
+        "text": "युद्ध में बालि कैसे मारा गया, और सुग्रीव कैसे सिंहासन पर बैठा। संधि, तारा का विलाप; बारिश की रातों में जागते हुए बिताया गया समय। रघु के सिंह-पुत्र का क्रोध; सेनाओं का एक साथ इकट्ठा होना। चारों ओर जासूसों को भेजना, और सभी क्षेत्रों की जानकारी देना। राम के हाथों से दी गई अंगूठी; वह गुफा जहाँ भालू रहता था। अपने जीवन को समाप्त करने के लिए प्रस्तावित उपवास; सम्पाति उनका मित्र बना। पहाड़ पर चढ़ना, हनुमान का अथाह खाई पर छलांग लगाना। हनुमान शाम को कैसे चुपके से अंदर घुसा; उसकी योजना राक्षसों को धोखा देने की थी। वह चौक से होते हुए उन कमरों तक कैसे पहुँचा, जहाँ स्त्रियाँ आराम कर रही थीं, वह अशोक उद्यान में आया और वहाँ उसे राम की बंदी पत्नी मिली।"
+      },
+      "explanation": "Vali falls and Sugriva becomes king. Tara laments, the rainy months pass, and Rama's anger grows while he waits. The armies gather and are sent in every direction, and Rama gives his ring. The searchers consider fasting until death before Sampati offers help. Hanuman climbs the mountain, leaps the sea and enters Lanka at night, looks through the women's rooms, reaches the Ashoka grove and finds Sita.",
+      "lifeApplication": "Waiting is part of the work. When progress is slow, use the time to prepare and keep your purpose clear, the way the story holds its focus through the rainy months.",
+      "reflectionPrompt": "What are you waiting for right now? How could you use the waiting time well?",
+      "themes": [
+        "leadership",
+        "self-discipline"
+      ],
+      "characters": [
+        "rama",
+        "hanuman",
+        "sita"
+      ],
+      "releaseDate": "2026-12-16"
     }
   ],
   "characters": [
@@ -1123,6 +1157,16 @@
       "importance": "The outline names a visit to her and the gift of a fragrant unguent as one episode of the story. The poem tells it in full later.",
       "introducedIn": "vr-k1-s003-v011",
       "firstMention": "1.3.11",
+      "relations": []
+    },
+    {
+      "id": "tara",
+      "name": "Tara",
+      "nameDevanagari": "तारा",
+      "role": "Woman named in Valmiki's outline",
+      "importance": "The outline mentions her lament as one episode of the story. The poem tells it in full later.",
+      "introducedIn": "vr-k1-s003-v016",
+      "firstMention": "1.3.16",
       "relations": []
     }
   ]
