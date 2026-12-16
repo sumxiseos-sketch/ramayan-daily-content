@@ -964,6 +964,40 @@
         "sita"
       ],
       "releaseDate": "2026-12-16"
+    },
+    {
+      "id": "vr-k1-s003-v021",
+      "title": "A Message Delivered, a Sea to Cross",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "3",
+      "verse": "21-25",
+      "originalScript": "Devanagari",
+      "originalScriptText": "अभिज्ञानप्रदानं च सीतायाश्चापि भाषणम् ।\nराक्षसीतर्जनं चैव त्रिजटास्वप्नदर्शनम् ॥ २१ ॥\nमणिप्रदानं सीताया वृक्षभङ्गं तथैव च ।\nराक्षसीविद्रवं चैव किङ्कराणां निबर्हणम् ॥ २२ ॥\nग्रहणं वायुसूनोश्च लङ्कादाहाभिगर्जनम् ।\nप्रतिप्लवनमेवाथ मधूनां हरणं तथा ॥ २३ ॥\nराघवाश्वासनं चैव मणिनिर्यातनं तथा ।\nसङ्गमं च समुद्रस्य नलसेतोश् च बन्धनम् ॥ २४ ॥\nप्रतारं च समुद्रस्य रात्रौ लङ्कावरोधनम् ।\nविभीषणेन संसर्गं वधोपायनिवेदनम् ॥ २५ ॥",
+      "transliteration": "abhijñānapradānaṃ ca sītāyāścāpi bhāṣaṇam |\nrākṣasītarjanaṃ caiva trijaṭāsvapnadarśanam || 21 ||\nmaṇipradānaṃ sītāyā vṛkṣabhaṅgaṃ tathaiva ca |\nrākṣasīvidravaṃ caiva kiṅkarāṇāṃ nibarhaṇam || 22 ||\ngrahaṇaṃ vāyusūnośca laṅkādāhābhigarjanam |\npratiplavanamevātha madhūnāṃ haraṇaṃ tathā || 23 ||\nrāghavāśvāsanaṃ caiva maṇiniryātanaṃ tathā |\nsaṅgamaṃ ca samudrasya nalasetoś ca bandhanam || 24 ||\npratāraṃ ca samudrasya rātrau laṅkāvarodhanam |\nvibhīṣaṇena saṃsargaṃ vadhopāyanivedanam || 25 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "His colloquy with her he sought,\nAnd giving of the ring he brought.\nHow Sítá gave a gem o'erjoyed;\nHow Hanumán the grove destroyed,\nHow giantesses trembling fled,\nAnd servant fiends were smitten dead.\nHow Hanumán was seized; their ire\nWhen Lanká blazed with hostile fire.\nHis leap across the sea once more;\nThe eating of the honey store,\nHow Ráma he consoled, and how\nHe showed the gem from Sítá's brow,\nWith Ocean, Ráma's interview;\nThe bridge that Nala o'er it threw.\nThe crossing, and the sitting down\nAt night round Lanká's royal town.\nThe treaty with Vibhíshan made:\nThe plan for Rávan's slaughter laid."
+      },
+      "translationHi": {
+        "text": "वह उससे बातचीत करना चाहता था, और उसने जो अंगूठी लाई थी, वह उसे देना चाहता था। सीता ने कैसे हर्षित होकर एक रत्न दिया; हनुमान ने कैसे वन को नष्ट किया, कैसे दानवियाँ थरथराती हुई भाग गईं, और राक्षस सेवक मारे गए। हनुमान को कैसे पकड़ा गया; जब लंका शत्रुता की आग से जल उठी तो वे कैसे क्रोधित हुए। उसकी एक बार फिर समुद्र के पार की छलांग; मधु भंडार का भक्षण; उसने किस तरह राम को सांत्वना दी और किस तरह उसने सीता के माथे का रत्न दिखाया; समुद्र के साथ राम की बातचीत; वह पुल जिसे नल ने उस पर डाला था। उस पार जाना और रात में लंका के शाही नगर के चारों ओर बैठना। विभीषण के साथ संधि की गई: रावण के वध की योजना बनाई गई।"
+      },
+      "explanation": "Hanuman gives Sita the token and speaks with her, and she gives him a jewel for Rama. He destroys the grove, defeats those sent against him, is captured and sees Lanka burn. He leaps back across the sea, consoles Rama and shows him the gem. Rama meets the Ocean, Nala builds the bridge, and the army crosses and camps around Lanka. Vibhishana joins them and tells them how Ravana can be defeated.",
+      "lifeApplication": "Bringing good news to someone in distress is a real form of help. Think of someone who may be waiting to hear that things will be all right, and get in touch today.",
+      "reflectionPrompt": "Who is waiting for a message from you? What would you like to say?",
+      "themes": [
+        "friendship",
+        "compassion"
+      ],
+      "characters": [
+        "hanuman",
+        "sita",
+        "rama"
+      ],
+      "releaseDate": "2026-12-17"
     }
   ],
   "characters": [
@@ -1167,6 +1201,16 @@
       "importance": "The outline mentions her lament as one episode of the story. The poem tells it in full later.",
       "introducedIn": "vr-k1-s003-v016",
       "firstMention": "1.3.16",
+      "relations": []
+    },
+    {
+      "id": "trijata",
+      "name": "Trijata",
+      "nameDevanagari": "त्रिजटा",
+      "role": "Woman named in Valmiki's outline",
+      "importance": "The outline mentions a dream of hers as one episode of the story. The poem tells it in full later.",
+      "introducedIn": "vr-k1-s003-v021",
+      "firstMention": "1.3.21",
       "relations": []
     }
   ]
