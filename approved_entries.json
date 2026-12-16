@@ -998,6 +998,43 @@
         "rama"
       ],
       "releaseDate": "2026-12-17"
+    },
+    {
+      "id": "vr-k1-s003-v026",
+      "title": "The Whole Story, and What Comes After",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "3",
+      "verse": "26-29",
+      "originalScript": "Devanagari",
+      "originalScriptText": "कुम्भकर्णस्य निधनं मेघनादनिबर्हणम् ।\nरावणस्य विनाशं च सीतावाप्तिमरेः पुरे ॥ २६ ॥\nबिभीषणाभिषेकं च पुष्पकस्य च दर्शनम् ।\nअयोध्यायाश्च गमनं भरतेन समागमम् ॥ २७ ॥\nरामाभिषेकाभ्युदयं सर्वसैन्यविसर्जनम् ।\nस्वराष्ट्ररञ्जनं चैव वैदेह्याश् च विसर्जनम् ॥ २८ ॥\nअनागतं च यत्किं चिद्रामस्य वसुधातले ।\nतच्चकारोत्तरे काव्ये वाल्मीकिर्भगवानृषिः ॥ २९ ॥",
+      "transliteration": "kumbhakarṇasya nidhanaṃ meghanādanibarhaṇam |\nrāvaṇasya vināśaṃ ca sītāvāptimareḥ pure || 26 ||\nbibhīṣaṇābhiṣekaṃ ca puṣpakasya ca darśanam |\nayodhyāyāśca gamanaṃ bharatena samāgamam || 27 ||\nrāmābhiṣekābhyudayaṃ sarvasainyavisarjanam |\nsvarāṣṭrarañjanaṃ caiva vaidehyāś ca visarjanam || 28 ||\nanāgataṃ ca yatkiṃ cidrāmasya vasudhātale |\ntaccakārottare kāvye vālmīkirbhagavānṛṣiḥ || 29 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "How Kumbhakarna in his pride\nAnd Meghanáda fought and died.\nHow Rávan in the fight was slain,\nAnd captive Sítá brought again.\nVibhíshan set upon the throne;\nThe flying chariot Pushpak shown.\nHow in the flying car they rode\nTo Bháradvája's cabin abode,\nThe Wind-God's son sent on afar;\nHow Bharat met the flying car.\nHow Ráma then was king ordained;\nThe legions their discharge obtained.\nHow Ráma cast his queen away;\nHow grew the people's love each day.\nThus did the saint Válmíki tell\nWhate'er in Ráma's life befell,\nAnd in the closing verse, all\nThat yet to come will once befall."
+      },
+      "translationHi": {
+        "text": "कैसे कुंभकर्ण ने अपने अहंकार में और मेघनाद ने लड़ते हुए प्राण गंवाए। युद्ध में रावण कैसे मारा गया, और बंदी सीता को कैसे वापस लाया गया। विभीषण को सिंहासन पर बैठाया गया; उड़ता रथ पुष्पक दिखाया गया। वे उस उड़ने वाली गाड़ी में सवार होकर भारद्वाज के कुटिया-निवास तक कैसे पहुँचे, पवन-देव के पुत्र को दूर भेजा गया; भरत उड़ने वाली गाड़ी से कैसे मिला। फिर कैसे राम को राजा नियुक्त किया गया; सेनाओं को छुट्टी मिल गई। रामा ने अपनी रानी को कैसे त्याग दिया; हर दिन लोगों का प्रेम कैसे बढ़ता गया। इस प्रकार संत वाल्मीकि ने बताया कि राम के जीवन में क्या-क्या हुआ, और अंतिम छंद में उन्होंने बताया कि जो कुछ अभी होना बाकी है, वह भी एक न एक दिन ज़रूर होगा।"
+      },
+      "explanation": "The summary reaches the end of the war. Kumbhakarna and Meghanada fall, Ravana is killed, Sita is recovered and Vibhishana is crowned. Rama rides the flying chariot, meets Bharata and is crowned king, and the armies are sent home. It also notes that the people's love grows and that Rama sends Sita away, which the poem tells later. The last verse says Valmiki also composed what was still to come, in a later part of the poem.",
+      "lifeApplication": "Look at the whole arc of a story instead of the hardest scene in it. When something is painful, ask what came before it and what follows, and how they connect.",
+      "reflectionPrompt": "Which difficult moment in your life makes more sense when you see the whole story around it?",
+      "themes": [
+        "wisdom",
+        "dharma"
+      ],
+      "characters": [
+        "rama",
+        "sita",
+        "ravana",
+        "kumbhakarna",
+        "meghanada",
+        "bharata"
+      ],
+      "releaseDate": "2026-12-18"
     }
   ],
   "characters": [
@@ -1211,6 +1248,26 @@
       "importance": "The outline mentions a dream of hers as one episode of the story. The poem tells it in full later.",
       "introducedIn": "vr-k1-s003-v021",
       "firstMention": "1.3.21",
+      "relations": []
+    },
+    {
+      "id": "kumbhakarna",
+      "name": "Kumbhakarna",
+      "nameDevanagari": "कुम्भकर्ण",
+      "role": "Figure named in Valmiki's outline",
+      "importance": "Named in the outline's closing verses. The poem tells his part in full later.",
+      "introducedIn": "vr-k1-s003-v026",
+      "firstMention": "1.3.26",
+      "relations": []
+    },
+    {
+      "id": "meghanada",
+      "name": "Meghanada",
+      "nameDevanagari": "मेघनाद",
+      "role": "Figure named in Valmiki's outline",
+      "importance": "Named in the outline's closing verses. The poem tells his part in full later.",
+      "introducedIn": "vr-k1-s003-v026",
+      "firstMention": "1.3.26",
       "relations": []
     }
   ]
