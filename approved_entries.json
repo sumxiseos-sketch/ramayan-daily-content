@@ -1035,6 +1035,40 @@
         "bharata"
       ],
       "releaseDate": "2026-12-18"
+    },
+    {
+      "id": "vr-k1-s004-v001",
+      "title": "Who Will Carry the Story?",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "4",
+      "verse": "1-5",
+      "originalScript": "Devanagari",
+      "originalScriptText": "प्राप्तराज्यस्य रामस्य वाल्मीकिर्भगवानृषिः ।\nचकार चरितं कृत्स्नं विचित्रपदमात्मवान् ॥ १ ॥\nकृत्वा तु तन्महाप्राज्ञः सभविष्यं सहोत्तरम् ।\nचिन्तयामास को न्वेतत्प्रयुञ्जीयादिति प्रभुः ॥ २ ॥\nतस्य चिन्तयमानस्य महर्षेर्भावितात्मनः ।\nअगृह्णीतां ततः पादौ मुनिवेषौ कुशीलवौ ॥ ३ ॥\nकुशीलवौ तु धर्मज्ञौ राजपुत्रौ यशस्विनौ ।\nभ्रातरौ स्वरसम्पन्नौ ददर्शाश्रमवासिनौ ॥ ४ ॥\nस तु मेधाविनौ दृष्ट्वा वेदेषु परिनिष्ठितौ ।\nवेदोपबृह्मणार्थाय तावग्राहयत प्रभुः ॥ ५ ॥",
+      "transliteration": "prāptarājyasya rāmasya vālmīkirbhagavānṛṣiḥ |\ncakāra caritaṃ kṛtsnaṃ vicitrapadamātmavān || 1 ||\nkṛtvā tu tanmahāprājñaḥ sabhaviṣyaṃ sahottaram |\ncintayāmāsa ko nvetatprayuñjīyāditi prabhuḥ || 2 ||\ntasya cintayamānasya maharṣerbhāvitātmanaḥ |\nagṛhṇītāṃ tataḥ pādau muniveṣau kuśīlavau || 3 ||\nkuśīlavau tu dharmajñau rājaputrau yaśasvinau |\nbhrātarau svarasampannau dadarśāśramavāsinau || 4 ||\nsa tu medhāvinau dṛṣṭvā vedeṣu pariniṣṭhitau |\nvedopabṛhmaṇārthāya tāvagrāhayata prabhuḥ || 5 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "When to the end the tale was brought,\nRose in the sage's mind the thought;\nNow who throughout this earth will go,\nAnd tell it forth that all may know?'\nAs thus he mused with anxious breast,\nBehold, in hermit's raiment dressed,\nKuśa and Lava came to greet\nTheir master and embrace his feet.\nThe twins he saw, that princely pair\nSweet-voiced, who dwelt beside him there.\nNone for the task could be more fit,\nFor skilled were they in Holy Writ;\nAnd so the great Rámáyan, fraught\nWith lore divine, to them he taught:"
+      },
+      "translationHi": {
+        "text": "जब कहानी का अंत आ गया, तो ऋषि के मन में यह विचार आया; अब इस धरती पर कौन जाएगा, और इसे बताएगा ताकि सभी जान सकें?' जब वह इस तरह चिंतित मन से सोच रहा था, तब देखो, तपस्वियों के वस्त्र पहने हुए, कुश और लव अपने गुरु का अभिवादन करने और उनके चरणों को स्पर्श करने के लिए आए। उसने उन जुड़वाँ भाइयों को देखा, वे राजकुमारों की जोड़ी, मधुर वाणी वाले, जो वहाँ उसके पास ही रहते थे। इस कार्य के लिए उनसे अधिक उपयुक्त कोई नहीं हो सकता था, क्योंकि वे पवित्र ग्रंथों में निपुण थे; और इसलिए उन्होंने उन्हें दिव्य ज्ञान से भरी महान रामायण सिखाई:"
+      },
+      "explanation": "Valmiki has finished composing the whole poem and wonders who could recite it. Just then two brothers in ascetic dress, Kusha and Lava, come to touch his feet. He sees that they are intelligent, well trained in the Vedas and sweet-voiced, living in his hermitage, and he teaches them the Ramayana. A story needs people to carry it forward.",
+      "lifeApplication": "Knowledge that stays with one person is easily lost. Think of one skill or lesson you could teach someone this month, and offer to do it.",
+      "reflectionPrompt": "What do you know that you could pass on? Who might be glad to learn it?",
+      "themes": [
+        "wisdom",
+        "responsibility"
+      ],
+      "characters": [
+        "valmiki",
+        "kusha",
+        "lava"
+      ],
+      "releaseDate": "2026-12-19"
     }
   ],
   "characters": [
@@ -1269,6 +1303,44 @@
       "introducedIn": "vr-k1-s003-v026",
       "firstMention": "1.3.26",
       "relations": []
+    },
+    {
+      "id": "kusha",
+      "name": "Kusha",
+      "nameDevanagari": "कुश",
+      "role": "Young singer taught the Ramayana by Valmiki",
+      "importance": "One of two brothers in ascetic dress who touch Valmiki's feet. He sees they are gifted, learned in the Vedas and sweet-voiced, and teaches them the Ramayana. They sing it to assemblies of sages and later before Rama.",
+      "introducedIn": "vr-k1-s004-v001",
+      "firstMention": "1.4.3",
+      "relations": [
+        {
+          "id": "lava",
+          "relation": "brother"
+        },
+        {
+          "id": "valmiki",
+          "relation": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "lava",
+      "name": "Lava",
+      "nameDevanagari": "लव",
+      "role": "Young singer taught the Ramayana by Valmiki",
+      "importance": "One of two brothers in ascetic dress who touch Valmiki's feet. He sees they are gifted, learned in the Vedas and sweet-voiced, and teaches them the Ramayana. They sing it to assemblies of sages and later before Rama.",
+      "introducedIn": "vr-k1-s004-v001",
+      "firstMention": "1.4.3",
+      "relations": [
+        {
+          "id": "kusha",
+          "relation": "brother"
+        },
+        {
+          "id": "valmiki",
+          "relation": "teacher"
+        }
+      ]
     }
   ]
 }
