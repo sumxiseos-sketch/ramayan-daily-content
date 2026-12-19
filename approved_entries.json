@@ -1103,6 +1103,39 @@
         "lava"
       ],
       "releaseDate": "2026-12-20"
+    },
+    {
+      "id": "vr-k1-s004-v013",
+      "title": "Tears and Praise",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "4",
+      "verse": "13-18",
+      "originalScript": "Devanagari",
+      "originalScriptText": "तौ कदा चित्समेतानामृषीणां भावितात्मनाम् ।\nआसीनानां समीपस्थाविदं काव्यमगायताम् ॥ १३ ॥\nतच्छ्रुत्वा मुनयः सर्वे बाष्पपर्याकुलेक्षणाः ।\nसाधु साध्वित्य्तावूचतुः परं विस्मयमागताः ॥ १४ ॥\nते प्रीतमनसः सर्वे मुनयो धर्मवत्सलाः ।\nप्रशशंसुः प्रशस्तव्यौ गायमानौ कुशीलवौ ॥ १५ ॥\nअहो गीतस्य माधुर्यं श्लोकानां च विशेषतः ।\nचिरनिर्वृत्तमप्येतत्प्रत्यक्षमिव दर्शितम् ॥ १६ ॥\nप्रविश्य तावुभौ सुष्ठु तदा भावमगायताम् ।\nसहितौ मधुरं रक्तं सम्पन्नं स्वरसम्पदा ॥ १७ ॥\nएवं प्रशस्यमानौ तौ तपःश्लाघ्यैर्महर्षिभिः ।\nसंरक्ततरमत्यर्थं मधुरं तावगायताम् ॥ १८ ॥",
+      "transliteration": "tau kadā citsametānāmṛṣīṇāṃ bhāvitātmanām |\nāsīnānāṃ samīpasthāvidaṃ kāvyamagāyatām || 13 ||\ntacchrutvā munayaḥ sarve bāṣpaparyākulekṣaṇāḥ |\nsādhu sādhvitytāvūcatuḥ paraṃ vismayamāgatāḥ || 14 ||\nte prītamanasaḥ sarve munayo dharmavatsalāḥ |\npraśaśaṃsuḥ praśastavyau gāyamānau kuśīlavau || 15 ||\naho gītasya mādhuryaṃ ślokānāṃ ca viśeṣataḥ |\nciranirvṛttamapyetatpratyakṣamiva darśitam || 16 ||\npraviśya tāvubhau suṣṭhu tadā bhāvamagāyatām |\nsahitau madhuraṃ raktaṃ sampannaṃ svarasampadā || 17 ||\nevaṃ praśasyamānau tau tapaḥślāghyairmaharṣibhiḥ |\nsaṃraktataramatyarthaṃ madhuraṃ tāvagāyatām || 18 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Sometimes the pair rose up to sing,\nSurrounded by a holy ring,\nWhere seated on the grass had met\nFull many a musing anchoret.\nThen tears bedimmed those gentle eyes,\nAs transport took them and surprise,\nAnd as they listened every one\nCried in delight, Well done! Well done!\nThose sages versed in holy lore\nPraised the sweet minstrels more and more:\nAnd wondered at the singers' skill,\nAnd the bard's verses sweeter still,\nWhich laid so clear before the eye\nThe glorious deeds of days gone by.\nThus by the virtuous hermits praised,\nInspirited their voice they raised."
+      },
+      "translationHi": {
+        "text": "कभी-कभी दोनों उठकर गाने लगते थे, एक पवित्र घेरे से घिरे हुए, जहाँ घास पर बैठे हुए कई विचारशील संन्यासी इकट्ठे हुए थे। फिर उन कोमल आँखों में आँसू आ गए, जब वे भाव-विभोर और आश्चर्यचकित हो गए, और जब वे सुनते रहे, तो हर कोई खुशी से चिल्ला उठा, शाबाश! बहुत खूब! पवित्र ज्ञान में पारंगत वे ऋषि-मुनि उन मधुर गायकों की बार-बार प्रशंसा करते रहे: और गायकों की कुशलता पर आश्चर्यचकित हुए, और कवि की कविताएँ और भी मधुर थीं, जिन्होंने बीते दिनों के गौरवशाली कार्यों को आँखों के सामने इतनी स्पष्टता से रख दिया। इस प्रकार नेक साधुओं द्वारा उनकी प्रशंसा की गई, और वे उत्साह से अपनी आवाज़ें बुलंद करने लगे।"
+      },
+      "explanation": "The brothers sing in a circle of sages. The listeners weep with wonder and call out their approval. They praise the sweetness of the singing and the verses, and say it makes events from long ago seem to unfold before their eyes. Encouraged, the singers perform with even more feeling.",
+      "lifeApplication": "Praise is most helpful when it is specific. Today, tell someone exactly what you appreciated about something they did, and see how it lifts them.",
+      "reflectionPrompt": "Whose effort deserves specific thanks from you? What exactly would you say?",
+      "themes": [
+        "wisdom",
+        "compassion"
+      ],
+      "characters": [
+        "kusha",
+        "lava"
+      ],
+      "releaseDate": "2026-12-21"
     }
   ],
   "characters": [
