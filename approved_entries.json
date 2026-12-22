@@ -1207,6 +1207,39 @@
         "lava"
       ],
       "releaseDate": "2026-12-23"
+    },
+    {
+      "id": "vr-k1-s005-v001",
+      "title": "A Royal Line and Its Story",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "5",
+      "verse": "1-4",
+      "originalScript": "Devanagari",
+      "originalScriptText": "सर्वापूर्वमियं येषामासीत्कृत्स्ना वसुन्धरा ।\nप्रजापतिमुपादाय नृपाणां जयशालिनाम् ॥ १ ॥\nयेषां स सगरो नाम सागरो येन खानितः ।\nषष्टिः पुत्रसहस्राणि यं यान्तं पर्यवारयन् ॥ २ ॥\nइक्ष्वाकूणामिदं तेषां राज्ञां वंशे महात्मनाम् ।\nमहदुत्पन्नमाख्यानं रामायणमिति श्रुतम् ॥ ३ ॥\nतदिदं वर्तयिष्यामि सर्वं निखिलमादितः ।\nधर्मकामार्थसहितं श्रोतव्यमनसूयया ॥ ४ ॥",
+      "transliteration": "sarvāpūrvamiyaṃ yeṣāmāsītkṛtsnā vasundharā |\nprajāpatimupādāya nṛpāṇāṃ jayaśālinām || 1 ||\nyeṣāṃ sa sagaro nāma sāgaro yena khānitaḥ |\nṣaṣṭiḥ putrasahasrāṇi yaṃ yāntaṃ paryavārayan || 2 ||\nikṣvākūṇāmidaṃ teṣāṃ rājñāṃ vaṃśe mahātmanām |\nmahadutpannamākhyānaṃ rāmāyaṇamiti śrutam || 3 ||\ntadidaṃ vartayiṣyāmi sarvaṃ nikhilamāditaḥ |\ndharmakāmārthasahitaṃ śrotavyamanasūyayā || 4 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Ikshváku's sons from days of old\nWere ever brave and mighty-souled.\nThe land their arms had made their own\nWas bounded by the sea alone.\nTheir holy works have won them praise,\nThrough countless years, from Manu's days.\nTheir ancient sire was Sagar, he\nWhose high command dug out the sea:\nWith sixty thousand sons to throng\nAround him as he marched along.\nFrom them this glorious tale proceeds;\nThe great Rámáyan tells their deeds.\nThis noble song whose lines contain,\nLessons of duty, love, and gain,\nWe two will now at length recite,\nWhile good men listen with delight."
+      },
+      "translationHi": {
+        "text": "प्राचीन काल से ही इक्ष्वाकु के पुत्र हमेशा बहादुर और शक्तिशाली स्वभाव के थे। जिस भूमि को उन्होंने अपनी भुजाओं से अपना बनाया था, उसकी सीमा केवल समुद्र तक ही थी। उनके पवित्र कार्यों ने उन्हें मनु के दिनों से लेकर अनगिनत वर्षों तक प्रशंसा दिलाई है। उनके प्राचीन पिता सागर थे, जिन्होंने अपने उच्च आदेश से समुद्र को खोदा था: उनके साथ-साथ चलते हुए उनके इर्द-गिर्द साठ हज़ार पुत्रों की भीड़ थी। यही वह वंश है जिससे यह गौरवशाली गाथा आरंभ होती है; महान रामायण उनके कारनामों का वर्णन करती है। यह महान गीत, जिसकी पंक्तियों में कर्तव्य, प्रेम और लाभ के पाठ हैं, हम दोनों अब इसे पूरी तरह से सुनाएँगे, जबकि अच्छे लोग खुशी-खुशी सुनेंगे।"
+      },
+      "explanation": "The twins begin by naming the family whose deeds the poem tells. The kings of the Ikshvaku line were brave and held the earth up to the sea, and their ancestor Sagara had sixty thousand sons. The Ramayana comes from this line and teaches duty, love and prosperity. The singers promise to recite it from the beginning for good listeners.",
+      "lifeApplication": "Knowing where you come from helps you decide where to go. Ask an older relative about one story from your family, and write it down.",
+      "reflectionPrompt": "What is one thing from your family's past that you are proud of? How could it shape what you do now?",
+      "themes": [
+        "family",
+        "dharma"
+      ],
+      "characters": [
+        "ikshvaku",
+        "sagara"
+      ],
+      "releaseDate": "2026-12-24"
     }
   ],
   "characters": [
@@ -1488,6 +1521,16 @@
       "importance": "Rama calls Shatrughna with his other brothers to listen to the singers.",
       "introducedIn": "vr-k1-s004-v024",
       "firstMention": "1.4.24",
+      "relations": []
+    },
+    {
+      "id": "sagara",
+      "name": "Sagara",
+      "nameDevanagari": "सगर",
+      "role": "Ancient Ikshvaku king",
+      "importance": "An Ikshvaku king who had the sea dug; sixty thousand sons followed him.",
+      "introducedIn": "vr-k1-s005-v001",
+      "firstMention": "1.5.2",
       "relations": []
     }
   ]
