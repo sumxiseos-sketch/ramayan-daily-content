@@ -1240,6 +1240,39 @@
         "sagara"
       ],
       "releaseDate": "2026-12-24"
+    },
+    {
+      "id": "vr-k1-s005-v005",
+      "title": "The City of Ayodhya",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "5",
+      "verse": "5-9",
+      "originalScript": "Devanagari",
+      "originalScriptText": "कोसलो नाम मुदितः स्फीतो जनपदो महान् ।\nनिविष्टः सरयूतीरे प्रभूतधनधान्यवान् ॥ ५ ॥\nअयोध्या नाम नगरी तत्रासील्लोकविश्रुता ।\nमनुना मानवेन्द्रेण या पुरी निर्मिता स्वयम् ॥ ६ ॥\nआयता दश च द्वे च योजनानि महापुरी ।\nश्रीमती त्रीणि विस्तीर्णा सुविभक्तमहापथा ॥ ७ ॥\nराजमार्गेण महता सुविभक्तेन शोभिता ।\nमुक्तपुष्पावकीर्णेन जलसिक्तेन नित्यशः ॥ ८ ॥\nतां तु राजा दशरथो महाराष्ट्रविवर्धनः ।\nपुरीमावासयामास दिवि देवपतिर्यथा ॥ ९ ॥",
+      "transliteration": "kosalo nāma muditaḥ sphīto janapado mahān |\nniviṣṭaḥ sarayūtīre prabhūtadhanadhānyavān || 5 ||\nayodhyā nāma nagarī tatrāsīllokaviśrutā |\nmanunā mānavendreṇa yā purī nirmitā svayam || 6 ||\nāyatā daśa ca dve ca yojanāni mahāpurī |\nśrīmatī trīṇi vistīrṇā suvibhaktamahāpathā || 7 ||\nrājamārgeṇa mahatā suvibhaktena śobhitā |\nmuktapuṣpāvakīrṇena jalasiktena nityaśaḥ || 8 ||\ntāṃ tu rājā daśaratho mahārāṣṭravivardhanaḥ |\npurīmāvāsayāmāsa divi devapatiryathā || 9 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "On Sarjú's bank, of ample size,\nThe happy realm of Kośal lies,\nWith fertile length of fair champaign\nAnd flocks and herds and wealth of grain.\nThere, famous in her old renown,\nAyodhyá stands, the royal town,\nIn bygone ages built and planned\nBy sainted Manu's princely hand.\nImperial seat! her walls extend\nTwelve measured leagues from end to end,\nAnd three in width from side to side,\nWith square and palace beautified.\nHer gates at even distance stand;\nHer ample roads are wisely planned.\nRight glorious is her royal street\nWhere streams allay the dust and heat.\nOn level ground in even row\nHer houses rise in goodly show:\nTerrace and palace, arch and gate\nThe queenly city decorate.\nHigh are her ramparts, strong and vast,\nBy ways at even distance passed,\nWith circling moat, both deep and wide,\nAnd store of weapons fortified.\nKing Daśaratha, lofty-souled,\nThat city guarded and controlled,\nWith towering Sál trees belted round,\nAnd many a grove and pleasure ground,\nAs royal Indra, throned on high,\nRules his fair city in the sky."
+      },
+      "translationHi": {
+        "text": "सरजू के विशाल तट पर, कोशल का सुखी राज्य स्थित है, जहाँ उपजाऊ मैदान, भेड़-बकरियाँ, पशु-धन और अनाज की भरमार है। वहाँ, अपने प्राचीन गौरव के लिए प्रसिद्ध, अयोध्या स्थित है, वह शाही नगर, जिसे प्राचीन युगों में पवित्र मनु के राजसी हाथों ने बनवाया और अभिकल्पित किया था। साम्राज्य की राजधानी! उसकी दीवारें एक सिरे से दूसरे सिरे तक बारह मील तक फैली हुई हैं और चौड़ाई में एक सिरे से दूसरे सिरे तक तीन मील तक फैली हुई हैं, जो चौराहों और महलों से सुशोभित हैं। उसके दरवाज़े समान दूरी पर खड़े हैं; उसकी चौड़ी सड़कें बुद्धिमानी से बनाई गई हैं। उसकी शाही सड़क सचमुच शानदार है, जहाँ जलधाराएँ धूल और गर्मी को कम करती हैं। सपाट ज़मीन पर समान दूरी पर स्थित उसके घर सुंदर ढंग से खड़े हैं: छज्जे और महल, मेहराब और दरवाज़े इस राजसी शहर को सजाते हैं। उसके परकोटे ऊँचे, मज़बूत और विशाल हैं, समान दूरी पर बनी सड़कों से होकर गुज़रते हैं, चारों ओर गहरे और चौड़े खाई से घिरे हुए हैं, और हथियारों के भंडार से सुदृढ़ हैं। उच्च-आत्मा वाले राजा दशरथ, उस शहर की रक्षा करते और उसे नियंत्रित करते थे, जो ऊँचे-ऊँचे साल के पेड़ों से घिरा हुआ था, और जहाँ अनेक उपवन और आनंद-स्थल थे, जैसे ऊँचे सिंहासन पर विराजमान राजा इंद्र आकाश में अपने सुंदर शहर पर शासन करते हैं।"
+      },
+      "explanation": "The setting is Kosala, a happy country on the Sarayu river, and its capital Ayodhya, built long ago by Manu himself. The city is twelve yojanas long and three wide, with well-planned roads and a grand main street that is kept watered. King Dasharatha made it his home and ruled it as Indra rules the city of the gods.",
+      "lifeApplication": "A well-kept shared place says something about the people who share it. Do one small thing to improve a space you share, whether tidying, repairing or cleaning.",
+      "reflectionPrompt": "What shared space around you could use some care? What is one thing you could do about it?",
+      "themes": [
+        "leadership",
+        "responsibility"
+      ],
+      "characters": [
+        "dasharatha",
+        "manu"
+      ],
+      "releaseDate": "2026-12-25"
     }
   ],
   "characters": [
@@ -1531,6 +1564,16 @@
       "importance": "An Ikshvaku king who had the sea dug; sixty thousand sons followed him.",
       "introducedIn": "vr-k1-s005-v001",
       "firstMention": "1.5.2",
+      "relations": []
+    },
+    {
+      "id": "manu",
+      "name": "Manu",
+      "nameDevanagari": "मनु",
+      "role": "First king, founder of Ayodhya",
+      "importance": "Ayodhya was built by Manu.",
+      "introducedIn": "vr-k1-s005-v005",
+      "firstMention": "1.5.6",
       "relations": []
     }
   ]
