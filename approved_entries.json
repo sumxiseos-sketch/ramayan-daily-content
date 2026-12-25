@@ -1303,6 +1303,36 @@
       ],
       "characters": [],
       "releaseDate": "2026-12-26"
+    },
+    {
+      "id": "vr-k1-s005-v015",
+      "title": "Beauty and Order Together",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "5",
+      "verse": "15-19",
+      "originalScript": "Devanagari",
+      "originalScriptText": "प्रसादै रत्नविकृतैः पर्वतैरुपशोभिताम् ।\nकूटागारैश्च सम्पूर्णामिन्द्रस्येवामरावतीम् ॥ १५ ॥\nचित्रामष्टापदाकारां वरनारीगणैर्युताम् ।\nसर्वरत्नसमाकीर्णां विमानगृहशोभिताम् ॥ १६ ॥\nगृहगाढामविच्छिद्रां समभूमौ निवेशिताम् ।\nशालितण्डुलसम्पूर्णामिक्षुकाण्डरसोदकाम् ॥ १७ ॥\nदुन्दुभीभिर्मृदङ्गैश्च वीणाभिः पणवैस्तथा ।\nनादितां भृशमत्यर्थं पृथिव्यां तामनुत्तमाम् ॥ १८ ॥\nविमानमिव सिद्धानां तपसाधिगतं दिवि ।\nसुनिवेशितवेश्मान्तां नरोत्तमसमावृताम् ॥ १९ ॥",
+      "transliteration": "prasādai ratnavikṛtaiḥ parvatairupaśobhitām |\nkūṭāgāraiśca sampūrṇāmindrasyevāmarāvatīm || 15 ||\ncitrāmaṣṭāpadākārāṃ varanārīgaṇairyutām |\nsarvaratnasamākīrṇāṃ vimānagṛhaśobhitām || 16 ||\ngṛhagāḍhāmavicchidrāṃ samabhūmau niveśitām |\nśālitaṇḍulasampūrṇāmikṣukāṇḍarasodakām || 17 ||\ndundubhībhirmṛdaṅgaiśca vīṇābhiḥ paṇavaistathā |\nnāditāṃ bhṛśamatyarthaṃ pṛthivyāṃ tāmanuttamām || 18 ||\nvimānamiva siddhānāṃ tapasādhigataṃ divi |\nsuniveśitaveśmāntāṃ narottamasamāvṛtām || 19 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "With many an elephant and steed,\nAnd wains for draught and cars for speed.\nWith envoys sent by distant kings,\nAnd merchants with their precious things,\nWith banners o'er her roofs that play,\nAnd weapons that a hundred slay;\nAll warlike engines framed by man,\nAnd every class of artisan.\nA city rich beyond compare\nWith bards and minstrels gathered there,\nAnd men and damsels who entrance\nThe soul with play and song and dance.\nIn every street is heard the lute,\nThe drum, the tabret, and the flute,\nThe Veda chanted soft and low,\nThe ringing of the archer's bow;"
+      },
+      "translationHi": {
+        "text": "बहुत सारे हाथियों और घोड़ों के साथ, और माल ढोने के लिए गाड़ियाँ और तेज़ गति के लिए रथ। दूर-दराज़ के राजाओं द्वारा भेजे गए दूतों के साथ, और अपने कीमती सामान लेकर आए व्यापारियों के साथ, उसकी छतों पर लहराते झंडों के साथ, और ऐसे हथियारों के साथ जो सौ लोगों को मार सकते हैं; मनुष्य द्वारा बनाए गए सभी युद्ध-उपकरणों के साथ, और हर तरह के कारीगरों के साथ। एक ऐसा शहर जो तुलना से परे समृद्ध है, जहाँ कवि और गायकों की भीड़ लगी है, और ऐसे पुरुष और स्त्रियाँ हैं जो अपने नाटकों, गीतों और नृत्यों से मन को मोह लेते हैं। हर गली में गूँजती है तान, ढोल, डफ़ली और बांसुरी की धुन, वेद-मंत्रों का मधुर गान, धनुर्धर के धनुष की टन-टन।"
+      },
+      "explanation": "The city's mansions are likened to jewelled hills, and the whole city to Amaravati, the city of Indra. It is full of fine houses, rice and sugarcane, and the sound of drums, lutes and other instruments. It is described as the finest city on earth, like a heavenly chariot won through austerity. Beauty and order are shown as belonging together.",
+      "lifeApplication": "Order and beauty support each other. Spend ten minutes arranging one corner of your home or workspace so that it is both tidy and pleasant to look at.",
+      "reflectionPrompt": "What part of your surroundings would feel better if you gave it a little care?",
+      "themes": [
+        "dharma",
+        "wisdom"
+      ],
+      "characters": [],
+      "releaseDate": "2026-12-27"
     }
   ],
   "characters": [
