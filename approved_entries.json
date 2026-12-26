@@ -1333,6 +1333,36 @@
       ],
       "characters": [],
       "releaseDate": "2026-12-27"
+    },
+    {
+      "id": "vr-k1-s005-v020",
+      "title": "Guardians and Teachers",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "5",
+      "verse": "20-23",
+      "originalScript": "Devanagari",
+      "originalScriptText": "ये च बाणैर्न विध्यन्ति विविक्तमपरापरम् ।\nशब्दवेध्यं च विततं लघुहस्ता विशारदाः ॥ २० ॥\nसिंहव्याघ्रवराहाणां मत्तानां नदतां वने ।\nहन्तारो निशितैः शस्त्रैर्बलाद्बाहुबलैरपि ॥ २१ ॥\nतादृशानां सहस्रैस्तामभिपूर्णां महारथैः ।\nपुरीमावासयामास राजा दशरथस्तदा ॥ २२ ॥\nतामग्निमद्भिर्गुणवद्भिरावृतां\nद्विजोत्तमैर्वेदषडङ्गपारगैः ।\nसहस्रदैः सत्यरतैर्महात्मभिर्\nमहर्षिकल्पैरृषिभिश्च केवलैः ॥ २३ ॥",
+      "transliteration": "ye ca bāṇairna vidhyanti viviktamaparāparam |\nśabdavedhyaṃ ca vitataṃ laghuhastā viśāradāḥ || 20 ||\nsiṃhavyāghravarāhāṇāṃ mattānāṃ nadatāṃ vane |\nhantāro niśitaiḥ śastrairbalādbāhubalairapi || 21 ||\ntādṛśānāṃ sahasraistāmabhipūrṇāṃ mahārathaiḥ |\npurīmāvāsayāmāsa rājā daśarathastadā || 22 ||\ntāmagnimadbhirguṇavadbhirāvṛtāṃ\ndvijottamairvedaṣaḍaṅgapāragaiḥ |\nsahasradaiḥ satyaratairmahātmabhir\nmaharṣikalpairṛṣibhiśca kevalaiḥ || 23 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "With bands of godlike heroes skilled\nIn every warlike weapon, filled,\nAnd kept by warriors from the foe,\nAs Nágas guard their home below.\nThere wisest Bráhmans evermore\nThe flame of worship feed,\nAnd versed in all the Vedas' lore,\nTheir lives of virtue lead.\nTruthful and pure, they freely give;\nThey keep each sense controlled,\nAnd in their holy fervour live\nLike the great saints of old."
+      },
+      "translationHi": {
+        "text": "हर तरह के युद्ध-शस्त्रों में निपुण, देवताओं जैसे नायकों के दलों के साथ, जो योद्धाओं द्वारा भरे हुए हैं और शत्रु से सुरक्षित रखे जाते हैं, जैसे नाग अपने नीचे के घर की रक्षा करते हैं। वहाँ सबसे बुद्धिमान ब्राह्मण हमेशा पूजा की ज्वाला को प्रज्वलित करते हैं, और वेदों के सभी ज्ञान में पारंगत होकर, वे अपने जीवन को सदाचार के साथ बिताते हैं। वे सच्चे और पवित्र हैं, वे उदारता से दान करते हैं; वे अपनी हर इंद्रिय को नियंत्रित रखते हैं, और अपने पवित्र उत्साह में प्राचीन महान संतों की तरह जीते हैं।"
+      },
+      "explanation": "The city is guarded by thousands of skilled archers who can hit a target by sound and who hunt dangerous animals with their weapons. It is also home to learned Brahmins who keep the sacred fires, know the Vedas, give freely and live truthfully. A good city has both those who protect it and those who teach.",
+      "lifeApplication": "Both protectors and teachers hold a community together. Think of someone who keeps you safe, such as a parent, a doctor or a neighbour, and someone who teaches you, and thank them.",
+      "reflectionPrompt": "Who protects you, and who teaches you? What would you like them to know?",
+      "themes": [
+        "dharma",
+        "responsibility"
+      ],
+      "characters": [],
+      "releaseDate": "2026-12-28"
     }
   ],
   "characters": [
