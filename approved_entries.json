@@ -1363,6 +1363,40 @@
       ],
       "characters": [],
       "releaseDate": "2026-12-28"
+    },
+    {
+      "id": "vr-k1-s006-v001",
+      "title": "A King Who Looked Ahead",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "6",
+      "verse": "1-5",
+      "originalScript": "Devanagari",
+      "originalScriptText": "पुर्यां तस्यामयोध्यायां वेदवित्सर्वसङ्ग्रहः ।\nदीर्घदर्शी महातेजाः पौरजानपदप्रियः ॥ १ ॥\nइक्ष्वाकूणामतिरथो यज्वा धर्मरतो वशी ।\nमहर्षिकल्पो राजर्षिस्त्रिषु लोकृषु विश्रुतः ॥ २ ॥\nबलवान्निहतामित्रो मित्रवान्विजितेन्द्रियः ।\nधनैश्च सञ्चयैश्चान्यैः शक्रवैश्रवणोपमः ॥ ३ ॥\nयथा मनुर्महातेजा लोकस्य परिरक्षिता ।\nतथा दशरथो राजा वसञ्जगदपालयत् ॥ ४ ॥\nतेन सत्याभिसन्धेन त्रिवर्गमनुतिष्ठता ।\nपालिता सा पुरी श्रेष्ठेन्द्रेण इवामरावती ॥ ५ ॥",
+      "transliteration": "puryāṃ tasyāmayodhyāyāṃ vedavitsarvasaṅgrahaḥ |\ndīrghadarśī mahātejāḥ paurajānapadapriyaḥ || 1 ||\nikṣvākūṇāmatiratho yajvā dharmarato vaśī |\nmaharṣikalpo rājarṣistriṣu lokṛṣu viśrutaḥ || 2 ||\nbalavānnihatāmitro mitravānvijitendriyaḥ |\ndhanaiśca sañcayaiścānyaiḥ śakravaiśravaṇopamaḥ || 3 ||\nyathā manurmahātejā lokasya parirakṣitā |\ntathā daśaratho rājā vasañjagadapālayat || 4 ||\ntena satyābhisandhena trivargamanutiṣṭhatā |\npālitā sā purī śreṣṭhendreṇa ivāmarāvatī || 5 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "There reigned a king of name revered,\nTo country and to town endeared,\nGreat Daśaratha, good and sage.\nWell read in Scripture's holy page:\nUpon his kingdom's weal intent,\nMighty and brave and provident;\nThe pride of old Ikshváku's seed\nFor lofty thought and righteous deed.\nPeer of the saints, for virtues famed,\nFor foes subdued and passions tamed:\nA rival in his wealth untold\nOf Indra and the Lord of Gold.\nLike Manu first of kings, he reigned.\nAnd worthily his state maintained,\nFor firm and just and ever true\nLove, duty, gain he kept in view,\nAnd ruled his city rich and free,\nLike Indra's Amarávatí."
+      },
+      "translationHi": {
+        "text": "वहाँ एक ऐसे राजा का शासन था, जिसका नाम पूजनीय था, जो देश और नगर के लिए प्रिय था, महान दशरथ, जो भला और बुद्धिमान था। वह शास्त्रों के पवित्र पन्नों का अच्छा जानकार था: अपने राज्य की भलाई के लिए समर्पित, शक्तिशाली, बहादुर और दूरदर्शी; ऊँचे विचारों और नेक कार्यों के कारण प्राचीन इक्ष्वाकु वंश का गौरव। संतों के समकक्ष, अपने गुणों के लिए प्रसिद्ध, शत्रुओं को परास्त करने और कामनाओं पर काबू पाने के लिए विख्यात: अपनी अपार संपत्ति के मामले में इंद्र और कुबेर के समकक्ष। वह राजाओं में पहले मनु की तरह राज्य करता था। और उसने अपनी स्थिति को गरिमापूर्ण ढंग से बनाए रखा, क्योंकि वह दृढ़, न्यायप्रिय और सदैव सच्चा था। प्रेम, कर्तव्य और लाभ को उसने हमेशा ध्यान में रखा और अपने शहर को समृद्ध और स्वतंत्र रखा, जैसे इंद्र का अमरवाती।"
+      },
+      "explanation": "Dasharatha is introduced as a learned, far-sighted king, loved by the people of the city and country, a great warrior of the Ikshvaku line who has mastered himself. He is compared to a sage-king, to Indra and Kubera in wealth, and to Manu in protecting the world. He kept the city safe as Indra protects Amaravati.",
+      "lifeApplication": "A good leader looks beyond today. Before you decide something this week, ask what effect it will have in a year.",
+      "reflectionPrompt": "What decision are you facing that deserves a longer view? What might be different in a year?",
+      "themes": [
+        "leadership",
+        "wisdom"
+      ],
+      "characters": [
+        "dasharatha",
+        "manu",
+        "ikshvaku"
+      ],
+      "releaseDate": "2026-12-29"
     }
   ],
   "characters": [
