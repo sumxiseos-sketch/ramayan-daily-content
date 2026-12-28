@@ -1397,6 +1397,36 @@
         "ikshvaku"
       ],
       "releaseDate": "2026-12-29"
+    },
+    {
+      "id": "vr-k1-s006-v006",
+      "title": "People Who Had Enough",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "6",
+      "verse": "6-10",
+      "originalScript": "Devanagari",
+      "originalScriptText": "तस्मिन्पुरवरे हृष्टा धर्मात्मना बहु श्रुताः ।\nनरास्तुष्टाधनैः स्वैः स्वैरलुब्धाः सत्यवादिनः ॥ ६ ॥\nनाल्पसंनिचयः कश्चिदासीत्तस्मिन्पुरोत्तमे ।\nकुटुम्बी यो ह्यसिद्धार्थोऽगवाश्वधनधान्यवान् ॥ ७ ॥\nकामी वा न कदर्यो वा नृशंसः पुरुषः क्व चित् ।\nद्रष्टुं शक्यमयोध्यायां नाविद्वान्न च नास्तिकः ॥ ८ ॥\nसर्वे नराश्च नार्यश्च धर्मशीलाः सुसंयताः ।\nमुदिताः शीलवृत्ताभ्यां महर्षय इवामलाः ॥ ९ ॥\nनाकुण्डली नामुकुटी नास्रग्वी नाल्पभोगवान् ।\nनामृष्टो नानुलिप्ताङ्गो नासुगन्धश् च विद्यते ॥ १० ॥",
+      "transliteration": "tasminpuravare hṛṣṭā dharmātmanā bahu śrutāḥ |\nnarāstuṣṭādhanaiḥ svaiḥ svairalubdhāḥ satyavādinaḥ || 6 ||\nnālpasaṃnicayaḥ kaścidāsīttasminpurottame |\nkuṭumbī yo hyasiddhārtho'gavāśvadhanadhānyavān || 7 ||\nkāmī vā na kadaryo vā nṛśaṃsaḥ puruṣaḥ kva cit |\ndraṣṭuṃ śakyamayodhyāyāṃ nāvidvānna ca nāstikaḥ || 8 ||\nsarve narāśca nāryaśca dharmaśīlāḥ susaṃyatāḥ |\nmuditāḥ śīlavṛttābhyāṃ maharṣaya ivāmalāḥ || 9 ||\nnākuṇḍalī nāmukuṭī nāsragvī nālpabhogavān |\nnāmṛṣṭo nānuliptāṅgo nāsugandhaś ca vidyate || 10 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "And worthy of so fair a place\nThere dwelt a just and happy race\nWith troops of children blest.\nEach man contented sought no more,\nNor longed with envy for the store\nBy richer friends possessed.\nFor poverty was there unknown,\nAnd each man counted as his own\nKine, steeds, and gold, and grain.\nAll dressed in raiment bright and clean,\nAnd every townsman might be seen\nWith earrings, wreath, or chain.\nNone deigned to feed on broken fare,\nAnd none was false or stingy there.\nA piece of gold, the smallest pay,\nWas earned by labour for a day.\nOn every arm were bracelets worn,\nAnd none was faithless or forsworn,\nA braggart or unkind.\nNone lived upon another's wealth,\nNone pined with dread or broken health,\nOr dark disease of mind."
+      },
+      "translationHi": {
+        "text": "और इतनी सुंदर जगह के योग्य वहाँ एक नेक और खुशहाल जाति रहती थी, जिसके पास बच्चों के झुंड थे। हर व्यक्ति संतुष्ट था और कुछ और नहीं चाहता था, न ही वह अपने अमीर दोस्तों के पास मौजूद चीज़ों को ईर्ष्या से तरसता था। क्योंकि वहाँ गरीबी का नामोनिशान नहीं था, और हर व्यक्ति के पास अपनी गायें, घोड़े, सोना और अनाज था। सभी चमकदार और साफ़-सुथरे वस्त्र पहने हुए थे, और हर नगरवासी को झुमके, फूलों का हार या हार पहने हुए देखा जा सकता था। वहाँ कोई भी घटिया भोजन करने के लिए तैयार नहीं था, और वहाँ कोई भी झूठा या कंजूस नहीं था। सोने का एक टुकड़ा, सबसे कम मजदूरी, एक दिन की मेहनत से कमाई जाती थी। हर किसी की कलाइयों पर कंगन थे, और कोई भी बेवफ़ा या झूठा वादा करने वाला, डींग मारने वाला या बेरहम नहीं था। कोई भी दूसरे के धन पर नहीं जीता था, कोई भी भय या खराब सेहत या मन की किसी गंभीर बीमारी से परेशान नहीं था।"
+      },
+      "explanation": "The people of Ayodhya are described as happy, learned, truthful and content with what they have. No one is poor or greedy, and no one is cruel or without learning. Men and women alike are devoted to their duties and self-controlled, shining like pure sages. No one lacks earrings, garlands, perfume or the means to live well.",
+      "lifeApplication": "Contentment is not having everything but feeling that what you have is enough. Write down three things you already have that you would miss if they were gone.",
+      "reflectionPrompt": "What do you have that is truly enough? What could you stop chasing?",
+      "themes": [
+        "truth",
+        "dharma"
+      ],
+      "characters": [],
+      "releaseDate": "2026-12-30"
     }
   ],
   "characters": [
