@@ -1454,6 +1454,38 @@
       ],
       "characters": [],
       "releaseDate": "2026-12-31"
+    },
+    {
+      "id": "vr-k1-s006-v016",
+      "title": "Everyone in Their Place",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "6",
+      "verse": "16-19",
+      "originalScript": "Devanagari",
+      "originalScriptText": "वर्णेष्वग्र्यचतुर्थेषु देवतातिथिपूजकाः ।\nदीर्घायुषो नराः सर्वे धर्मं सत्यं च संश्रिताः ॥ १६ ॥\nक्षत्रं ब्रह्ममुखं चासीद्वैश्याः क्षत्रमनुव्रताः ।\nशूद्राः स्वधर्मनिरतास्त्रीन्वर्णानुपचारिणः ॥ १७ ॥\nसा तेनेक्ष्वाकुनाथेन पुरी सुपरिरक्षिता ।\nयथा पुरस्तान्मनुना मानवेन्द्रेण धीमता ॥ १८ ॥\nयोधानामग्निकल्पानां पेशलानाममर्षिणाम् ।\nसम्पूर्णाकृतविद्यानां गुहाकेसरिणाम् इव ॥ १९ ॥",
+      "transliteration": "varṇeṣvagryacaturtheṣu devatātithipūjakāḥ |\ndīrghāyuṣo narāḥ sarve dharmaṃ satyaṃ ca saṃśritāḥ || 16 ||\nkṣatraṃ brahmamukhaṃ cāsīdvaiśyāḥ kṣatramanuvratāḥ |\nśūdrāḥ svadharmaniratāstrīnvarṇānupacāriṇaḥ || 17 ||\nsā tenekṣvākunāthena purī suparirakṣitā |\nyathā purastānmanunā mānavendreṇa dhīmatā || 18 ||\nyodhānāmagnikalpānāṃ peśalānāmamarṣiṇām |\nsampūrṇākṛtavidyānāṃ guhākesariṇām iva || 19 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "To Bráhmans, as the laws ordain,\nThe Warrior caste were ever fain\nThe reverence due to pay;\nAnd these the Vaiśyas' peaceful crowd,\nWho trade and toil for gain, were proud\nTo honour and obey;\nAnd all were by the Śúdras served,\nWho never from their duty swerved,\nTheir proper worship all addressed\nTo Bráhman, spirits, God, and guest.\nPure and unmixt their rites remained,\nTheir race's honour ne'er was stained.\nCheered by his grandsons, sons, and wife,\nEach passed a long and happy life.\nThus was that famous city held\nBy one who all his race excelled,\nBlest in his gentle reign,\nAs the whole land aforetime swayed\nBy Manu, prince of men, obeyed\nHer king from main to main.\nAnd heroes kept her, strong and brave,\nAs lions guard their mountain cave:\nFierce as devouring flame they burned,\nAnd fought till death, but never turned."
+      },
+      "translationHi": {
+        "text": "जैसा कि कानून का आदेश है, योद्धा जाति हमेशा ब्राह्मणों को उचित सम्मान देने के लिए तत्पर रहती थी; और ये वैश्य समुदाय के शांतिप्रिय लोग, जो लाभ के लिए व्यापार और परिश्रम करते हैं, उन्हें सम्मान देने और उनका पालन करने में गर्व महसूस करते थे; और सभी की सेवा शूद्र करते थे, जो कभी भी अपने कर्तव्य से विचलित नहीं होते थे, उनकी उचित पूजा पूरी तरह से ब्राह्मण, आत्माओं, ईश्वर और मेहमानों के लिए समर्पित होती थी। उनके संस्कार शुद्ध और असंकर बने रहे, उनकी जाति का सम्मान कभी कलंकित नहीं हुआ। अपने पोतों, बेटों और पत्नी से उत्साहित होकर, हर एक ने लंबी और खुशहाल ज़िंदगी बिताई। इस प्रकार वह प्रसिद्ध नगर उस व्यक्ति के अधीन था, जो अपनी पूरी जाति में सर्वश्रेष्ठ था, उसके सौम्य शासन में आशीषित था, जैसे पहले पूरा देश मनु, मनुष्यों के राजकुमार के अधीन था, जो एक छोर से दूसरे छोर तक अपनी रानी का आज्ञाकारी था। और वीर योद्धाओं ने उसकी रक्षा की, जो शक्तिशाली और बहादुर थे, जैसे शेर अपनी पहाड़ी गुफा की रखवाली करते हैं: वे भस्म करने वाली आग की तरह भयंकर थे, और उन्होंने मौत तक लड़ते रहे, लेकिन कभी पीछे नहीं मुड़े।"
+      },
+      "explanation": "The people honour gods and guests and live long lives, guided by truth and dharma. The poem describes the four classes of society as each doing their own work and respecting the others, as the text imagines a well-ordered society of its time. The city is guarded as it was in Manu's day, by fierce and fearless warriors.",
+      "lifeApplication": "Every kind of work matters. Think of the work you do and the work others do for you, and speak to someone today about their work with respect.",
+      "reflectionPrompt": "Whose work do you tend to overlook? How could you show that you value it?",
+      "themes": [
+        "dharma",
+        "responsibility"
+      ],
+      "characters": [
+        "manu"
+      ],
+      "releaseDate": "2027-01-01"
     }
   ],
   "characters": [
