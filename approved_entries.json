@@ -1486,6 +1486,35 @@
         "manu"
       ],
       "releaseDate": "2027-01-01"
+    },
+    {
+      "id": "vr-k1-s006-v020",
+      "title": "Horses, Elephants and a Name That Fits",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "6",
+      "verse": "20-24",
+      "originalScript": "Devanagari",
+      "originalScriptText": "काम्बोजविषये जातैर्बाह्लीकैश्च हयोत्तमैः ।\nवनायुजैर्नदीजैश्च पूर्णाहरिहयोपमैः ॥ २० ॥\nविन्ध्यपर्वपजैर्मत्तैः पूर्णा हैमवतैरपि ।\nमदान्वितैरतिबलैर्मातङ्गैः पर्वतोपमैः ॥ २१ ॥\nअञ्जनादपि निष्क्रान्तैर्वामनादपि च द्विपैः ।\nभद्रमन्द्रैर्भद्रमृगैर्मृगमन्द्रैश्च सा पुरी ॥ २२ ॥\nनित्यमत्तैः सदा पूर्णा नागैरचलसंनिभैः ।\nसा योजने च द्वे भूयः सत्यनामा प्रकाशते ॥ २३ ॥\nतां सत्यनामां दृढतोरणार्गलाम्\nगृहैर्विचित्रैरुपशोभितां शिवाम् ।\nपुरीमयोध्यां नृसहस्रसङ्कुलां\nशशास वै शक्रसमो महीपतिः ॥ २४ ॥",
+      "transliteration": "kāmbojaviṣaye jātairbāhlīkaiśca hayottamaiḥ |\nvanāyujairnadījaiśca pūrṇāharihayopamaiḥ || 20 ||\nvindhyaparvapajairmattaiḥ pūrṇā haimavatairapi |\nmadānvitairatibalairmātaṅgaiḥ parvatopamaiḥ || 21 ||\nañjanādapi niṣkrāntairvāmanādapi ca dvipaiḥ |\nbhadramandrairbhadramṛgairmṛgamandraiśca sā purī || 22 ||\nnityamattaiḥ sadā pūrṇā nāgairacalasaṃnibhaiḥ |\nsā yojane ca dve bhūyaḥ satyanāmā prakāśate || 23 ||\ntāṃ satyanāmāṃ dṛḍhatoraṇārgalām\ngṛhairvicitrairupaśobhitāṃ śivām |\npurīmayodhyāṃ nṛsahasrasaṅkulāṃ\nśaśāsa vai śakrasamo mahīpatiḥ || 24 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Horses had she of noblest breed,\nLike Indra's for their form and speed,\nFrom Váhlí's hills and Sindhu's sand,\nVanáyu and Kámboja's land.\nHer noble elephants had strayed\nThrough Vindhyan and Himálayan shade,\nGigantic in their bulk and height,\nYet gentle in their matchless might.\nThey rivalled well the world-spread fame\nOf the great stock from which they came,\nOf Váman, vast of size,\nOf Mahápadma's glorious line,\nThine, Aujan, and, Airávat, thine.\nUpholders of the skies.\nWith those, enrolled in fourfold class,\nWho all their mighty kin surpass,\nWhom men Matangas name,\nAnd Mrigas spotted black and white,\nAnd Bhadras of unwearied might,\nAnd Mandras hard to tame.\nThus, worthy of the name she bore,\nAyodhyá for a league or more\nCast a bright glory round,\nWhere Daśaratha wise and great\nGoverned his fair ancestral state,\nWith every virtue crowned.\nLike Indra in the skies he reigned\nIn that good town whose wall contained\nHigh domes and turrets proud,\nWith gates and arcs of triumph decked,\nAnd sturdy barriers to protect\nHer gay and countless crowd."
+      },
+      "explanation": "Ayodhya is also filled with fine horses from distant lands and mighty, gentle elephants from the Vindhya and Himalaya forests. The poem says the city lives up to its name, Ayodhya, 'not to be fought against'. Dasharatha rules it like Indra in heaven, in a city of gates, domes and strong barriers.",
+      "lifeApplication": "A name is a promise. Think about what you would like your own name to stand for, and choose one action today that fits it.",
+      "reflectionPrompt": "What do you want your name to stand for? What small action today would fit it?",
+      "themes": [
+        "leadership",
+        "dharma"
+      ],
+      "characters": [
+        "dasharatha"
+      ],
+      "releaseDate": "2027-01-02"
     }
   ],
   "characters": [
