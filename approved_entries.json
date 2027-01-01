@@ -1515,6 +1515,48 @@
         "dasharatha"
       ],
       "releaseDate": "2027-01-02"
+    },
+    {
+      "id": "vr-k1-s007-v001",
+      "title": "A Cabinet of Eight",
+      "sourceWork": "valmikiRamayana",
+      "originalLanguage": "sanskrit",
+      "editorialStatus": "published",
+      "rightsStatus": "publicDomain",
+      "kanda": "Bala Kanda",
+      "chapter": "7",
+      "verse": "1-4",
+      "originalScript": "Devanagari",
+      "originalScriptText": "अष्टौ बभूवुर्वीरस्य तस्यामात्या यशस्विनः ।\nशुचयश्चानुरक्ताश्च राजकृत्येषु नित्यशः ॥ १ ॥\nधृष्टिर्जयन्तो विजयः सिद्धार्थो अर्थसाधकः ।\nअशोको मन्त्रपालश्च सुमन्त्रश्चाष्टमोऽभवत् ॥ २ ॥\nऋत्विजौ द्वावभिमतौ तस्यास्तामृषिसत्तमौ ।\nवसिष्ठो वामदेवश्च मन्त्रिणश्च तथापरे ॥ ३ ॥\nश्रीमन्तश्च महात्मानः शास्त्रज्ञा दृढविक्रमाः ।\nकीर्तिमन्तः प्रणिहिता यथा वचनकारिणः ॥ ४ ॥",
+      "transliteration": "aṣṭau babhūvurvīrasya tasyāmātyā yaśasvinaḥ |\nśucayaścānuraktāśca rājakṛtyeṣu nityaśaḥ || 1 ||\ndhṛṣṭirjayanto vijayaḥ siddhārtho arthasādhakaḥ |\naśoko mantrapālaśca sumantraścāṣṭamo'bhavat || 2 ||\nṛtvijau dvāvabhimatau tasyāstāmṛṣisattamau |\nvasiṣṭho vāmadevaśca mantriṇaśca tathāpare || 3 ||\nśrīmantaśca mahātmānaḥ śāstrajñā dṛḍhavikramāḥ |\nkīrtimantaḥ praṇihitā yathā vacanakāriṇaḥ || 4 ||",
+      "transliterationScheme": "IAST",
+      "translationEn": {
+        "text": "Two sages, holy saints, had he,\nHis ministers and priests to be:\nVasishtha, faithful to advise.\nAnd Vámadeva, Scripture-wise.\nEight other lords around him stood,\nAll skilled to counsel, wise and good;\nJayanta, Vijay, Dhrishti bold\nIn fight, affairs of war controlled:\nSiddhárth and Arthasádhak true\nWatched o'er expense and revenue,\nAnd Dharmapál and wise Aśok\nOf right and law and justice spoke.\nWith these the sage Sumantra, skilled\nTo urge the car, high station filled.\nAll these in knowledge duly trained\nEach passion and each sense restrained:\nWith modest manners, nobly bred\nEach plan and nod and look they read,\nUpon their neighbours' good intent,\nMost active and benevolent:"
+      },
+      "translationHi": {
+        "text": "उसके पास दो ऋषि, पवित्र संत थे, जो उसके मंत्री और पुजारी थे: वशिष्ठ, जो निष्ठापूर्वक सलाह देते थे। और वामदेव, जो शास्त्रों का ज्ञाता था। उसके आस-पास आठ अन्य सरदार खड़े थे, सभी परामर्श देने में कुशल, बुद्धिमान और अच्छे थे; जयंत, विजय, धृष्टि युद्ध में निडर, युद्ध के मामलों को नियंत्रित करते थे: सिद्धार्थ और अर्थसाधक सच्चे, खर्च और राजस्व पर नज़र रखते थे, और धर्मपाल और बुद्धिमान अशोक ने धर्म, कानून और न्याय की बातें कीं। इनके साथ ही बुद्धिमान सुमंत्र, जो रथ को आगे बढ़ाने में कुशल थे, उच्च पद पर आसीन हुए। ये सभी विधिवत ज्ञान प्राप्त थे, हर भावना और हर इंद्रिय को नियंत्रित करते थे: विनम्र व्यवहार वाले, उच्च कुल के, हर योजना, हर इशारे और हर नज़र को समझते थे, अपने साथियों के प्रति सद्भावना रखते थे, अत्यंत सक्रिय और परोपकारी थे:"
+      },
+      "explanation": "Dasharatha has eight ministers, each honest, loyal and diligent in royal duties: Dhrishti, Jayanta, Vijaya, Siddhartha, Arthasadhaka, Ashoka, Mantrapala and Sumantra. He also has two honoured priests, the great sages Vasishtha and Vamadeva. The poem takes care to say that they were learned, brave, famous and ready to follow his instructions, with Sumantra the eighth.",
+      "lifeApplication": "Good advisers tell you what is true and not only what you wish to hear. Choose one person whose honest opinion you trust and ask for it on something that matters.",
+      "reflectionPrompt": "Who gives you honest advice? What would you like to ask them?",
+      "themes": [
+        "wisdom",
+        "leadership"
+      ],
+      "characters": [
+        "dasharatha",
+        "vasishtha",
+        "vamadeva",
+        "sumantra",
+        "dhrishti",
+        "jayanta",
+        "vijaya",
+        "siddhartha",
+        "arthasadhaka",
+        "ashoka",
+        "mantrapala"
+      ],
+      "releaseDate": "2027-01-03"
     }
   ],
   "characters": [
@@ -1817,6 +1859,141 @@
       "introducedIn": "vr-k1-s005-v005",
       "firstMention": "1.5.6",
       "relations": []
+    },
+    {
+      "id": "arthasadhaka",
+      "name": "Arthasadhaka",
+      "nameDevanagari": "अर्थसाधक",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
+    },
+    {
+      "id": "ashoka",
+      "name": "Ashoka",
+      "nameDevanagari": "अशोक",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
+    },
+    {
+      "id": "dhrishti",
+      "name": "Dhrishti",
+      "nameDevanagari": "धृष्टि",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
+    },
+    {
+      "id": "jayanta",
+      "name": "Jayanta",
+      "nameDevanagari": "जयन्त",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
+    },
+    {
+      "id": "mantrapala",
+      "name": "Mantrapala",
+      "nameDevanagari": "मन्त्रपाल",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
+    },
+    {
+      "id": "siddhartha",
+      "name": "Siddhartha",
+      "nameDevanagari": "सिद्धार्थ",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
+    },
+    {
+      "id": "sumantra",
+      "name": "Sumantra",
+      "nameDevanagari": "सुमन्त्र",
+      "role": "Dasharatha's chief minister and charioteer",
+      "importance": "He is the eighth of Dasharatha's ministers.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "serves"
+        }
+      ]
+    },
+    {
+      "id": "vamadeva",
+      "name": "Vamadeva",
+      "nameDevanagari": "वामदेव",
+      "role": "Sage and priest of Dasharatha",
+      "importance": "He is one of Dasharatha's two chief priests, with Vasishtha.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.3",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "priest of"
+        }
+      ]
+    },
+    {
+      "id": "vijaya",
+      "name": "Vijaya",
+      "nameDevanagari": "विजय",
+      "role": "Minister of Dasharatha",
+      "importance": "One of Dasharatha's eight ministers, named in this verse.",
+      "introducedIn": "vr-k1-s007-v001",
+      "firstMention": "1.7.2",
+      "relations": [
+        {
+          "id": "dasharatha",
+          "relation": "minister of"
+        }
+      ]
     }
   ]
 }
